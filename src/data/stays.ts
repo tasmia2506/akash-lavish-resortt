@@ -53,7 +53,7 @@ export const stays: readonly Stay[] = [
     ],
     features: ["A-frame glass front", "Bed facing the view"],
     goodToKnow: ["For 2 to 4 guests.", ...common],
-    images: ["glass-house-exterior", "glass-house-interior"],
+    images: ["glass-house-exterior", "glass-house-interior", "glass-house-bedroom", "glass-house-sunset"],
   },
   {
     slug: "la-maison-rouge",
@@ -72,7 +72,7 @@ export const stays: readonly Stay[] = [
       "For 2 to 3 adults. Travelling with children? The resort will confirm on call or WhatsApp.",
       ...common,
     ],
-    images: ["rouge-night", "rouge-exterior", "rouge-bedroom", "rouge-table"],
+    images: ["rouge-exterior", "rouge-bedroom", "rouge-bed", "rouge-table", "rouge-night", "rouge-cottages"],
   },
   {
     slug: "le-rocher-villa",
@@ -87,7 +87,7 @@ export const stays: readonly Stay[] = [
     amenities: [],
     features: ["Raised on stilts", "Among mango and palm", "Takes up to 6"],
     goodToKnow: ["Booked for groups of 2, 3, 4 or 6.", ...common],
-    images: ["villa-exterior"],
+    images: ["villa-exterior", "villa-garden"],
   },
 ];
 

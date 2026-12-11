@@ -10,11 +10,11 @@ interface PhotoProps {
   eager?: boolean;
   parallax?: boolean;
   decorative?: boolean;
-  quality?: 60 | 90;
+  quality?: 60 | 75 | 90;
 }
 
 /** A cropped photograph that fills its own frame. */
-export default function Photo({ id, sizes, className, eager, parallax, decorative, quality = 60 }: PhotoProps) {
+export default function Photo({ id, sizes, className, eager, parallax, decorative, quality = 90 }: PhotoProps) {
   const asset = media(id);
   const image = (
     <Image

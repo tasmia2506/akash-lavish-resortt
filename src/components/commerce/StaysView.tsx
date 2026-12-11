@@ -95,8 +95,11 @@ function Suite({ stay, onBook }: { stay: Stay; onBook: () => void }) {
           <strong>{rupees(stay.rate)}</strong> a night · {stay.occupancy}
         </p>
         <div className="actions" data-avoid-float>
-          <button type="button" className="btn btn-solid" onClick={onBook}>
-            Book<span className="visually-hidden"> {stay.name}</span>
+          <button type="button" className="btn btn-solid book-now" onClick={onBook}>
+            Book now<span className="visually-hidden"> {stay.name}</span>
+            <span className="book-arrow" aria-hidden="true">
+              &rarr;
+            </span>
           </button>
           <Link href={`/stays/${stay.slug}`} className="btn btn-line">
             View stay<span className="visually-hidden"> {stay.name}</span>

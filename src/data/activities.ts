@@ -1,5 +1,5 @@
 // Every activity the resort listed, each with a picture and a short line.
-// "act-" pictures are mood photography, not taken at the resort (see photo-credits.json).
+// Pictures are the resort's own (see scripts/resort-photos.mjs).
 import type { MediaId } from "./media";
 
 export type ActivityGroup = "ropes" | "games" | "water";

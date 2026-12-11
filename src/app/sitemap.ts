@@ -11,7 +11,6 @@ const pages = [
   "/about",
   "/adventure",
   "/dining",
-  "/gallery",
   "/faq",
   "/contact",
   "/terms",

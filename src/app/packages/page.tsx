@@ -1,10 +1,13 @@
+import Image from "next/image";
 import Link from "next/link";
-import PackagesView from "@/components/commerce/PackagesView";
 import GoodToKnow from "@/components/commerce/GoodToKnow";
-import PageHero from "@/components/layout/PageHero";
-import { CHILD_RULE } from "@/lib/booking/catalog";
+import PackTabs from "@/components/commerce/PackTabs";
+import PackageParts from "@/components/commerce/PackageParts";
+import Icon from "@/components/ui/Icon";
+import JsonLd from "@/components/seo/JsonLd";
 import { resort } from "@/data/resort";
-import { buildMetadata } from "@/lib/seo";
+import { CHILD_RULE } from "@/lib/booking/catalog";
+import { breadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title: "Day-out and evening packages near Mysore",
@@ -17,23 +20,62 @@ export const metadata = buildMetadata({
 export default function PackagesPage() {
   return (
     <>
-      <PageHero
-        image="bg-packages"
-        title="Activity packages"
-        lead="A day by the lake, with adventure, meals and the pool."
-        trail={[{ name: "Packages", path: "/packages" }]}
-      />
-      <section className="section">
-        <div className="wrap">
-          <PackagesView />
-          <p className="fine after">
-            {CHILD_RULE} Every package includes the adventure course, pool and outdoor games. Water
-            sports and trekking are charged extra. Need help choosing?{" "}
-            <a href={resort.phoneHref}>Call {resort.phone}</a> or{" "}
-            <Link href="/contact">ask for a call back</Link>.
-          </p>
-        </div>
-      </section>
+      <div className="lp pk-page">
+        <JsonLd data={breadcrumbJsonLd([{ name: "Packages", path: "/packages" }])} />
+
+        <header className="pk-head">
+          <div className="pk-hero">
+            <div className="pk-hero-bg">
+              <Image src="/media/dayout-hero.jpg" alt="" fill priority sizes="100vw" />
+            </div>
+            <div className="pk-hero-copy">
+              <p className="pk-time">Day-out packages</p>
+              <h1>A Day Away. A Memory That Stays.</h1>
+              <p className="pk-lead">
+                Take a break from your routine and spend a refreshing day surrounded by nature.
+              </p>
+              <Link href="#choose" className="lp-pill lp-pill-light">
+                See the packages
+              </Link>
+            </div>
+          </div>
+        </header>
+
+        <section id="choose" aria-label="Packages">
+          <PackTabs active="activity" />
+          <PackageParts />
+        </section>
+
+        <ul className="pk-notes">
+          <li>
+            <span className="pk-note-icon">
+              <Icon name="child" size={26} />
+            </span>
+            <p>{CHILD_RULE}</p>
+          </li>
+          <li>
+            <span className="pk-note-icon">
+              <Icon name="zipline" size={26} />
+            </span>
+            <p>Every package includes the adventure course, pool and outdoor games.</p>
+          </li>
+          <li>
+            <span className="pk-note-icon">
+              <Icon name="tag" size={26} />
+            </span>
+            <p>Water sports and trekking are charged extra.</p>
+          </li>
+          <li>
+            <span className="pk-note-icon">
+              <Icon name="phone" size={26} />
+            </span>
+            <p>
+              Need help choosing? <a href={resort.phoneHref}>Call {resort.phone}</a> or{" "}
+              <Link href="/contact">ask for a call back</Link>.
+            </p>
+          </li>
+        </ul>
+      </div>
       <GoodToKnow />
     </>
   );

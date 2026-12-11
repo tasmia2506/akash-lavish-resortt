@@ -51,7 +51,7 @@ export default function Landing() {
         </picture>
       </div>
       <div className="landing-words">
-        <Image src="/icons/logo-light.svg" alt="" width={230} height={55} unoptimized />
+        <Image src="/icons/logo.png" alt="" width={230} height={145} unoptimized />
         <p className="landing-title">Where the forest meets the lake</p>
         <p className="landing-place">Channapatna, near Mysore</p>
         <button ref={button} type="button" className="btn btn-glass" onClick={enter}>

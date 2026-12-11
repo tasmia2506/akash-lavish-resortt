@@ -1,24 +1,24 @@
 {
   "lake-dusk-fronds": {
-    "src": "/media/lake-dusk-fronds.webp",
-    "width": 2000,
-    "height": 1125,
-    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAQCdASoQAAkAA4BaJZQCw7Dp+uZAAPZHRNJkvgzAR8UecLefsjDfZYRjB3KnILUxtcaThdT1f4LgJzVCjo1yJ71wzXAv1IAAAA==",
-    "alt": "Palm fronds framing the still lake and a dark hill ridge at dusk"
+    "src": "/media/resort-lake-dusk-fronds-3.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJZwAAuyJl6sgNmAA/uxWySzlPxIo/QAPhZJQ966kVZ2yPN1W0wH/V8bjDpiq9jB1LmxVUBP+HQDajALgAA==",
+    "alt": "Palm fronds framing the still lake and a dark hill ridge at sunset"
   },
   "lake-sunset-hills": {
-    "src": "/media/lake-sunset-hills.webp",
-    "width": 2000,
-    "height": 1125,
-    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAkAA4BaJYgCdAEegXgft6AAzi1yybTeZUb5+5bHKH50Cte1P9zo7QHO2K1R+dH8XTiJQoXnfEi+zMAB6DIsWghAPAAA",
-    "alt": "Golden evening sky over the lake, with a wooded hill and a boat near the far shore"
+    "src": "/media/resort-lake-sunset-hills.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQAAwAA4BaJQBOgCPtkn9vpngA/vB8E3IrsnpTHy8UHJLxTlm7rY99u5PqRko/6Pwd4oVz3lLQ0uAA",
+    "alt": "The sun setting behind wooded hills, with its light across the lake"
   },
   "lake-palms": {
-    "src": "/media/lake-palms.webp",
-    "width": 1125,
-    "height": 2000,
-    "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JYwDE2CHqMGBrDV4l0a+50MgAAP7sQUZyrVwNsAlDAbLBYhSllWg6g8dZkGOZUR6aXHwYnSmV7jmr02CLgsm3brv/KiS7R+FsETCTfvH19aq/3jjRkG2P4Jvp7Mxh3Rz8v9URIp/B4PrEgfN+jsbqTpoAAA==",
-    "alt": "The lake and a low green hill seen through hanging coconut palm leaves"
+    "src": "/media/resort-lake-palms-2.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoQAAwAA4BaJZwAAg5oU20AAP7zU9LCUY5Xh8l/CQi0Rbek+QaHBRoUP2vz/RtFfINTMp7fy4N/8pbzJfHi9Lr9oVImW7mR/FOCEAAA",
+    "alt": "The lake seen between tall coconut palms from the resort garden"
   },
   "lake-reflections": {
     "src": "/media/lake-reflections.webp",
@@ -49,25 +49,25 @@
     "alt": "Stone steps climbing between a palm trunk and dense green trees"
   },
   "mango-lawn": {
-    "src": "/media/mango-lawn.webp",
-    "width": 1125,
-    "height": 2000,
-    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoQABwAPu1kqU2ppaOiMAgBMB2JQBhQAweh11RLVWLc/DAA/uNFi2evvXtSNLRDZ3oR07L5+AwxN/rZK7JZ9xKHN55lg1Zrs6Xt08Sv/W/kh3r4fDws37WmzoAAAA==",
-    "alt": "A shaded lawn beneath low mango branches"
+    "src": "/media/resort-mango-lawn-3.webp",
+    "width": 1800,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZQCdABVS3MMsHwvTwAD+3ZAj7JulNwtlYFX81pA5YkwA+egBm6MjDsupY+Iny913bxSFrmKEg7AEF+EIMSGc/qg6j36r2yLW3bFFs60pv15Q+8+fWV5R7LS4jaIAAAA=",
+    "alt": "A shaded lawn with hanging lanterns beneath dense mango trees"
   },
   "ropes-palms": {
-    "src": "/media/ropes-palms.webp",
-    "width": 1125,
-    "height": 2000,
-    "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACwAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JQBOgAuwIJBHskO9JAAD+w/wu6kAqs3NRkqwO79C2T5MKFMytQHTxWXgO2ovlOq47T5Xtwgkx3XbJvm5N318I4DzUrOez7iATM0jxeWmVS9L3z+AZF7FIo7Y7gMmgsb84Oo3NXkyJ90hB+r9xQv5Peoh+32OUgQfnCjnSCjY4AAAA",
-    "alt": "Rope course lines strung between tall palms against the evening sky"
+    "src": "/media/resort-ropes-palms-3.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQAAwAA4BaJYgCdAD8qEZVenaYAAD+24NBEtEU/T1bA3BQxfPn14mtC7kcB0MjGLB0ZpzJsXCDtL0Ddg01fsZ4X5MP+lxI1Di7Vg/uF+VwAA==",
+    "alt": "The rope course with its platforms and plank bridge among tall coconut palms"
   },
   "garden-path": {
-    "src": "/media/garden-path.webp",
-    "width": 2000,
-    "height": 1500,
-    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAwAA4BaJQBOgCFlsMgBgAD+72JDbbsae/h3e0f/38iWwPLpwdBpK4QY4pFxUBtGIVxpKdAVwy9ZNg8lNQlkmInBQjFzBLYAAA==",
-    "alt": "A red-earth path through the garden, shaded by mango and palm trees"
+    "src": "/media/resort-garden-path.webp",
+    "width": 2390,
+    "height": 1585,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAQCdASoQAAsAA4BaJQBWAB022PCAAPn8gzzZgrgJH5C9bJKW+CmFKGR4u7DpPEm9buYMAGsfFoVpDphwE7XKxbKxoyDucNAZLF4tBKMNXEvqZQAAAA==",
+    "alt": "A paved path past the glass house and brick cottages, with loungers under the mango trees"
   },
   "rope-bridge": {
     "src": "/media/rope-bridge.webp",
@@ -84,39 +84,39 @@
     "alt": "La Maison Rouge, red brick under a Mangalore tile roof behind a mango tree"
   },
   "rouge-bedroom": {
-    "src": "/media/rouge-bedroom.webp",
-    "width": 896,
-    "height": 1195,
-    "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JQBYdu4APU9UH1yIEw7vNYoAA+gnf1jV5tBwuU81XzIs+HfPIfRAelUrbBr9G0fRe4+34zDuEttrhyqffISjUYlQ/gK3wqvISUpFON8yKf/P41vd3WYmHhQvy5jB3ZTW+Chs371nulMt3i8+q0kku6Cm9fEKF+cpcAAAA",
-    "alt": "La Maison Rouge bedroom with a white double bed, brick walls and a tiled roof overhead"
+    "src": "/media/resort-rouge-bedroom.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAgCdASoQAAwAA4BaJZQCw7EDqhUmt6//fgAA/s36G7RjHkJef+RLK0Y7gaAwqUtIIroC8fjvMGfBzRh7oCBaJfMCC4gxm6m9suATqxy/HHyPtBO7jMUPrdEfNFkmuz7UAA==",
+    "alt": "La Maison Rouge bedroom with a double bed, brick walls and a table by the window"
   },
   "rouge-table": {
-    "src": "/media/rouge-table.webp",
-    "width": 896,
-    "height": 1195,
-    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZACdMoADE3utKwIlOC3THYAA/rsMJ6egHphCq2OvVXnkZB0bK1tFSocRPIFXC9yvfp3gHi8J48eH6uNWtBuJObeTuxWjmGDksYhY29mgb/4/wbnh/ma7TjMG28jY5HdGAAAA",
-    "alt": "A round wooden table with two chairs inside brick-walled La Maison Rouge"
+    "src": "/media/resort-rouge-table.webp",
+    "width": 2250,
+    "height": 2280,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoQABAAA4BaJbACdADHS0b3HuzoAAD+uf54nEdo3DGmq+4AVeeQl6Qf+tMH3d5RaWMJPBSNF/ERpTiXc/kFsh/S2lO/cQxrulSJxA1uwgq4RL7SNGj3xdZnQxXOAAAA",
+    "alt": "A round wooden table with two chairs inside La Maison Rouge"
   },
   "rouge-night": {
-    "src": "/media/rouge-night.webp",
-    "width": 1086,
-    "height": 1448,
-    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoMYAEJVAneM/sJDDyqJwAD+6PG8Y/sVf7r6JpM0yVmNOE3OccchPNXvfyyO3RYbEQnlHXfrpUoYZ4szzI+tf1m59Ywn+O9fGURXOc0Vwg6bk3YtmsM/6Kn0DAAAAA==",
+    "src": "/media/resort-rouge-night.webp",
+    "width": 2250,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoQABEAPu1iqU2ppaOiMAgBMB2JYgCdACFrHlgpWuVzPnGEAP7mvyyo7oF9aGfVy3UoZiyum8OpHaoSAVOYXlUzm8cRScc/BPCZaNDsKdss80cGtn4HgObTeE8v+1HjJHaXbGzYA24HGCk/oIOfAAAA",
     "alt": "La Maison Rouge at nightfall, its window and porch lamp glowing under dark palms"
   },
   "villa-exterior": {
-    "src": "/media/villa-exterior.webp",
-    "width": 1365,
-    "height": 768,
-    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAkAA4BaJYgC7ACRvzw6AAD9uqq9xojDlPfe8m138uloYIDxlB6NV7GMpIaG6iMi7QmTO2eb2fHjpZJ1gAAA",
+    "src": "/media/resort-villa-exterior-3.webp",
+    "width": 1800,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JYwCdABwxQk6t/njpdphgAP7swWYCYu81AYkOBPYq+Qv04cjtwkTAtf1+Hu+Pw8oMc1acN11DccRRbx9FOup8XrayXmR4URJISSWTv1gAAA==",
     "alt": "Le Rocher Villa raised on stilts above a rocky bank among mango and palm trees"
   },
   "glass-house-exterior": {
-    "src": "/media/glass-house-exterior.webp",
-    "width": 1086,
-    "height": 1448,
-    "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdACKItAj83vKR3WC8APxUpfJCBvIdrbcZ2nUPSg3q0knW6evjexkQoC80385iT1cB2tyA5OYnii0NkIS2aJesS6oy0iqQG1DeOuzJvid54/Hgd0UiN/OAgXz8ZEGE1lNrPgonfdHxiXaZoPtfp47ZZz1V6Zj1mVAAAAA=",
-    "alt": "Maison de Verre, a tall A-frame glass house with a dark tiled roof under a blue sky"
+    "src": "/media/resort-glass-house-exterior-3.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAwAA4BaJZAC7AD7Ywy/i4AA/oklCE7PeSsGe476HW50PV/BmKsVq4ZKra6+6O5GHz/kAGLyf+NtXnOLxgv6O7lL85s9O0hz4D3MhclUGkNnQ1VHpJgA",
+    "alt": "Maison de Verre, the A-frame glass house lit from inside under a pink evening sky"
   },
   "glass-house-interior": {
     "src": "/media/glass-house-interior.webp",
@@ -210,221 +210,221 @@
     "alt": "A bonfire burning at dusk with benches around it"
   },
   "pool": {
-    "src": "/media/pool.webp",
-    "width": 1500,
-    "height": 2000,
-    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JQBfnMZeYCTOPoSN5fCxwAP7mjRlt7TBcrKp5rDrqJWzYV8G2PkzLLTk87/AfhMJHT2rpXd9rVIWeqc/vk/vwqjAZ8iajvnWnGcVbwwUQMYDWD2ef/8diOWZqzijQGAXvo+XiUBNqd0Jxc8j014WQ0ZKFtgAA",
-    "alt": "The blue-tiled swimming pool and its steps among coconut palms"
+    "src": "/media/resort-pool.webp",
+    "width": 2390,
+    "height": 1585,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJQBdgMXDlyqL2oAA/tJqowT7yJxhjg+ytopqNRPv1uDOhFyWlp/sjMgB4qE2jyfONhzUE2YAOLJfuyuqaWWYuTJicjfFaPFQAA==",
+    "alt": "The blue swimming pool with loungers, lawn and coconut palms"
   },
   "act-zipline": {
-    "src": "/media/act-zipline.webp",
-    "width": 1400,
-    "height": 1050,
-    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAwAA4BaJYgCdAYtfSSwv2DbgAD+vcaQGnRrB1DaKgyQAYsn4mUa0GfUawylYAvHHtW8xFhapGzZ2YKqz3M9CviDCUglu1xch9Dzxni4ZDYBtgA=",
-    "alt": "A person gliding along a zip line among trees"
+    "src": "/media/resort-act-zipline.webp",
+    "width": 1125,
+    "height": 1300,
+    "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACQAwCdASoQABIAPu1iqU2ppaOiMAgBMB2JZQC2yB0+n/GMkk8AAP6D9pBdwPHxTlJPaXkbIgjUjRbHeSq4ZHxgGEpkqfVfp9BbHMkX1Aa0iuzW1LMYWLbe6k4lfa3/+baZYz2VoZ+oJv4+2Pvi6NohnbNfNiQAAAA=",
+    "alt": "Rope course lines strung between tall palms at the resort"
   },
   "act-vine": {
-    "src": "/media/act-vine.webp",
-    "width": 1400,
-    "height": 1050,
-    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJbACdAEWgZPB8R1oAP7DbhxRv0T06Ileivenh7J4uEW7lAzLvomcRtmxnx80ova6cEU/L5b992pc+PoPus+Wbl0Rd2yFDTUAQQAA",
-    "alt": "A climber stepping across hanging wooden rungs"
+    "src": "/media/resort-act-vine-2.webp",
+    "width": 1350,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JZwAOcDcBcE66GIcBZqhbAAD+5SreGMj/lt/ezYuv6cDt+Vj3aWwQiFq7HfGt5nJB6WGXEe9phoAhNqqLZ5m/S8600PavBr368/Q9ak1BmgyceK1Nwr10EYPhy+oQrjZZRVn+Bg/FZFG+AAktJPwe7hVWeqS7cHhpECvuT9Y/2siGAAA=",
+    "alt": "Ropes strung through the mango trees at the resort"
   },
   "act-hanging-bridge": {
-    "src": "/media/act-hanging-bridge.webp",
-    "width": 1400,
-    "height": 1050,
-    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAwAA4BaJQBdgMV4eptUoAD+0qYYhzeZvi2Axvorh5UYjPKP/t182ngjQbwEXE+ZezEO5AOV8+sGGXiRhIyBcQWpYod741ed5o41PKnguAAA",
-    "alt": "A long hanging bridge over a green valley"
+    "src": "/media/resort-act-hanging-bridge-2.webp",
+    "width": 783,
+    "height": 1320,
+    "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoQABsAPu1iqU2ppaOiMAgBMB2JbACdLwAFlrvk4rPXuEuCmHTAAP2h+Nrp2I1QO/AES09i58Me+tIKNiwjw8tfPlnISIAJMKDWh3QAQf3EPC/r4jP/8z4/JoZiVe1xM1co/zRTGp1nPav82wpRfoshyktJLXI14TIEHjm6LA8YDxj8QLgAAA==",
+    "alt": "The hanging plank bridge running between the palms"
   },
   "act-burma-bridge": {
-    "src": "/media/act-burma-bridge.webp",
-    "width": 1400,
-    "height": 1051,
-    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJagCw7DjaEOhrgAA/hc7yoCAEgVp4WFkF3YZ4XDlf8gP+3XfunPiw5WS4d1nRv8+Ec0RuVCYZGvYxX7jxxJaAAA=",
-    "alt": "Walkers crossing a narrow bridge high among trees"
+    "src": "/media/resort-act-burma-bridge.webp",
+    "width": 1350,
+    "height": 1560,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoQABIAPu1iqU2ppaOiMAgBMB2JZQC/PagBqHgPXjnnBVLQa8AA+/XzLCgi+GWtCipy5r/YG6dEieqzlj9r5KQHCIEnqAny8BRFNyS9LfNsbM/gKN01VZGL7mrGcEwyeTaezv16HYmW6yAgaaeCfOAA",
+    "alt": "A rope course platform and lines among the coconut palms"
   },
   "act-beam": {
-    "src": "/media/act-beam.webp",
-    "width": 1400,
-    "height": 1000,
-    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAsAA4BaJZgCdACq/ufvsAD+tgO0pCHCD4LPbmF+CSMid1iEiIoDZuyn4IrDouDAFxRdUvWeHJKvT7eQe9KvZsAAAA==",
-    "alt": "A climber balancing on a high line against the sky"
+    "src": "/media/resort-act-beam-2.webp",
+    "width": 2400,
+    "height": 1350,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAkAA4BaJaAC7AEJ3qfvUYZAAP6FxbulEbzYuO1aTARGGZUVeQ62WkFAMXrOzKUs9Qwgvhdscpn9XqNguPEjwAA=",
+    "alt": "A high line stretched between trees above the resort lawn"
   },
   "act-thrill": {
-    "src": "/media/act-thrill.webp",
-    "width": 1400,
-    "height": 933,
-    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoQAAsAA4BaJYwC7AB6thWOsAD+wFd3TQn6t4ySa6zzWsaB2/3ZRr/18h2ziyBfiPVm57KGA2XPNZNeOGc9nmlHQeVlyVf9nAAAAA==",
-    "alt": "Platforms and walkways of an adventure course in a forest"
+    "src": "/media/resort-act-thrill-2.webp",
+    "width": 1012,
+    "height": 1320,
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbAC06B+D29N/Tv4VRbnrmgAA/pTV16fsfVaP4rjmsQWsPRlmlcdCXL6F+1Q5F3bYFk9cVrnz8jt0Yym4OgwBBH8wPj4sq0u3JklXFQOd/F24gGU81ZVSAAA=",
+    "alt": "Planks and ropes of the course seen from above"
   },
   "act-cricket": {
-    "src": "/media/act-cricket.webp",
-    "width": 1400,
-    "height": 1050,
-    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJbACdAEPQ5ap1VAA/vNcos930OtMPDM2PckKPp9aYqqUWhGwXrDoXKX/I1+R7KjrkObjd74vj7r7M/gAAA==",
-    "alt": "A batter and fielders on a green cricket ground"
+    "src": "/media/resort-act-cricket.webp",
+    "width": 1350,
+    "height": 1560,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAwCdASoQABIAPu1iqU2ppaOiMAgBMB2JYwAAUm1GrnAAAP7o9FKhJoDLdNoEvHe7X/lH9fawCj/36W97uyLjwjlEisnDwAA=",
+    "alt": "The open lawn under mango trees where games are played"
   },
   "act-badminton": {
-    "src": "/media/act-badminton.webp",
-    "width": 1400,
-    "height": 933,
-    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACQAQCdASoQAAsAA4BaJYgCdAB+qAAA/nFhNaHb5mCM9iLyia8+YG4cn2sWRUW7rT3Xyfpeq0m0pYAA",
-    "alt": "A badminton racket and shuttlecock"
+    "src": "/media/resort-act-badminton.webp",
+    "width": 1350,
+    "height": 1560,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABwAwCdASoQABIAPu1iqU2ppaOiMAgBMB2JZwAAW+0miw4yKUAA/u6YCfUcGnNLNgkL281o9k5n3TNJ0/+3NGe948gfj0+f3NBxAt7xWgA=",
+    "alt": "A net set up on the lawn under the trees"
   },
   "act-throwball": {
-    "src": "/media/act-throwball.webp",
-    "width": 1400,
-    "height": 1050,
-    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoQAAwAA4BaJQBOgMWvufiUZkwuAAD88ahPgpdzDbkqQ88NY3sMRob5jigsjfFhXGG0xHppZagyAkopd+R/FT2uyIVTysDCRIyohp7OSFFfC6THMLOGAAAA",
-    "alt": "A yellow throwball ready for play"
+    "src": "/media/resort-act-throwball-2.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAwAA4BaJQBdgCPqN41tynQAAP7c6kZUxcnj021dpQo/vJY3rm68DD99ND30linSb5B2KxLb7UTR4Vl//9va+3xJC/5uSl7nLDNXIXlAAA==",
+    "alt": "The paved play court among the mango trees"
   },
   "act-volleyball": {
-    "src": "/media/act-volleyball.webp",
-    "width": 1400,
-    "height": 1050,
-    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACQAgCdASoQAAwAA4BaJbACdGaAEC+WOS09yWIMoAD+ucmuLKF9peplKtKgNSucWM9KOkA5eesDM/nC7fhWERhsu5cyoRCxAkMfPS++CKw67oTV6FYCot/VTbY/8dCDLeyW9qDi3bpO7PI5/pieiJ9/gAA=",
-    "alt": "Volleyball players in silhouette against an orange evening"
+    "src": "/media/resort-act-volleyball.webp",
+    "width": 1350,
+    "height": 1560,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAwCdASoQABIAPu1iqU2ppaOiMAgBMB2JZQCdABdRF57VAftQccAA/n6cqwDqU2NlTjtBEsCn9mz89HHNvwkA1hitXZOUhDImd36mutxk8Jn2IeYXQAAA",
+    "alt": "A net strung across the shaded lawn"
   },
   "act-swim": {
-    "src": "/media/act-swim.webp",
-    "width": 1400,
-    "height": 933,
-    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAsAA4BaJbACdLoAAvkXoAAA/HkmsUeOlN4kjBQ3E9LWaqqd+20rGfIb+N8YTiXzAAAA",
-    "alt": "Palm reflections on clear blue pool water"
+    "src": "/media/resort-act-swim.webp",
+    "width": 1481,
+    "height": 896,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAoAA4BaJYwCdADL17CUB4FgAP7PgtMjMImjLx4f4K02R4tkALN1HKIh1v3tyaJKS57/j3AwIrQHIPRxkCXGa4ctJzBxoD2WABAgAAA=",
+    "alt": "Clear blue water in the resort pool"
   },
   "act-boating": {
-    "src": "/media/act-boating.webp",
-    "width": 1400,
-    "height": 933,
-    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAsAA4BaJZACdAENIp3fAAD+56QelIoMl2sDZuLYavfdUfUW04rnffCVycKwZLfA9XW5Vob44Ndt93RdIAAA",
-    "alt": "Small boats on a still lake"
+    "src": "/media/resort-act-boating.webp",
+    "width": 1600,
+    "height": 900,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAkAA4BaJYgCdAD0nZ6KoAD9tzjOgSNvt8q0FnBFQrfatkrhOr/vbMa0kUlrmTEOoYdeaYzfKMzXeEHkZbLxCW1gAA==",
+    "alt": "A boat on the lake beside the resort in evening light"
   },
   "act-kayaking": {
-    "src": "/media/act-kayaking.webp",
-    "width": 1400,
-    "height": 1050,
-    "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAwAA4BaJQBOgCHmVlwAAOGdXtFDwJVQLHUBxiBVVNkDfiK0Diy+XgAAAA==",
-    "alt": "A person paddling a kayak on open water"
+    "src": "/media/resort-act-kayaking.webp",
+    "width": 1350,
+    "height": 1560,
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoQABIAPu1iqU2ppaOiMAgBMB2JYwDCgBTXp6BQJ9TRZYAA/vOCWush3Kcm0ChWftKaghfwAGRm6x8scsbVOJa4NbAlShbxddS+pUupxIEkvjw5OYloU3lpEqvIifFGdzfpvVM4emUjErQydkuopeHDcrgAAA==",
+    "alt": "Calm water beside the resort, framed by palm leaves"
   },
   "act-banana": {
-    "src": "/media/act-banana.webp",
-    "width": 1400,
-    "height": 933,
-    "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAABwAQCdASoQAAsAA4BaJaQAARLKAAD93bbYRiJpujJtBlcY0j8TQzlZj2/eR00bWIjoAAAA",
-    "alt": "Riders on a banana boat"
+    "src": "/media/resort-act-banana.webp",
+    "width": 1920,
+    "height": 1350,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAsAA4BaJQBOgB9C1kxjOAAA/vQH+55SaukliSb1p/nglqPN1K4kwmDqFsYMtZyxUSvrFUpkihJiXzxjzFzOkAA=",
+    "alt": "The lake and hills beside the resort at sunset"
   },
   "act-standing": {
-    "src": "/media/act-standing.webp",
-    "width": 1400,
-    "height": 1050,
-    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAwAA4BaJbACdAEOzUKCsAD+sCaCPUVrYPOtKNYxq+v2bk3RGg+oy2IrB++rePMHY/r7PM90Sl6tG0AAAA==",
-    "alt": "A water skier standing on the wake behind a boat"
+    "src": "/media/resort-act-standing.webp",
+    "width": 1125,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABQBACdASoQABwAPu1iqU2ppaOiMAgBMB2JaACdL1yBe+04Z5M60lZ3fqzYAP7CPwC6WkqLB/cDNzKjZMLoT+8c3EuAt4tWBO627A/VF7Wwp+jJywrXNaDrQKEGvT6TuW7CYFfHAZ/2Dx8hqZyBa988V8TVWWc0329spvbjdNrkGHL4ShAwJhOtgAA=",
+    "alt": "Pink evening light on the lake"
   },
   "act-speedboat": {
-    "src": "/media/act-speedboat.webp",
-    "width": 1400,
-    "height": 1050,
-    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAwAA4BaJZwAAvZPTh7xgAD+ZUKXPSnFmH97xM4njhFqoeRW40UkA27l0MF8CSemiQPe+wg9ODkFgQAAAA==",
-    "alt": "A speedboat crossing a lake past a rocky islet"
+    "src": "/media/resort-act-speedboat.webp",
+    "width": 1125,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADQAwCdASoQABwAPu1iqU2ppaOiMAgBMB2JZwAARJpQ6fwMV/v2R4AA/tbY/rkWnBbOACI1vqusP91iupc9LQe8TzY6qfsLftnzF/mX/lZ6AtBpdVKtovzQOemqJ+z+/lHlRelemdyD/ufaZg06n20MN9Fh4lAEcLigQhY4ylXTauGAAAA=",
+    "alt": "Open water and reeds at the lake edge"
   },
   "act-jetski": {
-    "src": "/media/act-jetski.webp",
-    "width": 1400,
-    "height": 933,
-    "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsAA4BaJaACdAD1a4wDAUAA/iTpVxszsejUayLTCp7RSUvuTpFqTU8hWr44XOeksYMgUAA=",
-    "alt": "A jet ski rider in silhouette on golden water"
+    "src": "/media/resort-act-jetski.webp",
+    "width": 2000,
+    "height": 1125,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAkAA4BaJZQCw7EUWfmlcYAA+UJjuLHB+ZYOCtAOgkIR9jzvvjOtCcrrdWLui93Xim0H0FxH3RBr66dDcIOINx4TLUC/UgAAAA==",
+    "alt": "The wide lake at dusk with the hills behind"
   },
   "act-trekking": {
-    "src": "/media/act-trekking.webp",
-    "width": 1400,
-    "height": 1000,
-    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAsAA4BaJYwAAtqEgFAiuAD+7LM8ILcE7FRxau1SHmgkSE0IV8Aa84BP6ctR3iogyD+UsliTUAgXaKAAAA==",
-    "alt": "Walkers on a trail through tall bamboo"
+    "src": "/media/resort-act-trekking.webp",
+    "width": 2000,
+    "height": 1991,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQABAAA4BaJZACdADM90Wl4NAAAPlLQMHmbj+a3cxwaE/aK0+uJ6biTczyHMrdgzenPBsqOjzAgJ+nyPEtIdK36fKZfNlgvGvWl4iogg3eLbAAAAA=",
+    "alt": "Stone steps climbing between palms and green trees"
   },
   "mood-horizon-mirror": {
-    "src": "/media/mood-horizon-mirror.webp",
-    "width": 1920,
-    "height": 1280,
-    "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQAAsAA4BaJYwCdAEVJtDpggAAzh86427Zsew5EZeFR/scrKlRV3h8yhfa/5LpdXAAAA==",
-    "alt": "Clouds and a pale sky mirrored across still water to the horizon"
+    "src": "/media/resort-mood-horizon-mirror-2.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAwAA4BaJQBOgCKT75DvP5AA/vVASZDUEv+CBIlDsccksjPDO6uhgflfNXhpyP9W1xEz44JRg74kAAA=",
+    "alt": "Sunset over the lake and hills beside the resort"
   },
   "mood-horizon-island": {
-    "src": "/media/mood-horizon-island.webp",
-    "width": 1920,
-    "height": 1080,
-    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQAAkAA4BaJbACdGuAAn5jmumIAADOJ2bYajZGHnvLmwbcKSUNGp1OL8//ZkqhLfyLrywPqYGsH8L/FtHQ7/yAAAA=",
-    "alt": "An orange sunset behind the silhouette of a small wooded island"
+    "src": "/media/resort-mood-horizon-island.webp",
+    "width": 1800,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZwAAXuohk6z40OAAAP7Rc1Kh2lNesONtku+cVBTc0QW6DPuyyUtcVoRh2s4GnZk/FyADoL2+zuV126Tfiu7V4YLKilsIRay4Aw6AAAA=",
+    "alt": "Palms against an orange evening sky by the lake"
   },
   "mood-horizon-boat": {
-    "src": "/media/mood-horizon-boat.webp",
-    "width": 1920,
-    "height": 1440,
-    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJbACdADcDmhx6gAA/qntKE/Z9tsU0ZTBXM8T4fHjAtlClmKKNXWy4+LhJSWmaW8hvMDku30vRE5vvViZpX2CgAA=",
-    "alt": "A low golden sun laying a path of light past a small boat"
+    "src": "/media/resort-mood-horizon-boat.webp",
+    "width": 1600,
+    "height": 900,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAkAA4BaJYgCdAD0nZ6KoAD9tzjOgSNvt8q0FnBFQrfatkrhOr/vbMa0kUlrmTEOoYdeaYzfKMzXeEHkZbLxCW1gAA==",
+    "alt": "A boat on the lake under a golden sky"
   },
   "mood-dawn-kayak": {
-    "src": "/media/mood-dawn-kayak.webp",
-    "width": 1920,
-    "height": 1118,
-    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAkAA4BaJbACdADcT8RsMlAA/u0tbhSPeB9BvCURz0rDJPJMFxhDwhJ5t/1Sq2gVTAcmxGM9ff5ouiFzl3jvvcFfwbcX38jTG3dDTnRfDhN78WAAAA==",
-    "alt": "A lone paddler in amber morning mist"
+    "src": "/media/resort-mood-dawn-kayak-2.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoQAAwAA4BaJZwAAg5oU20AAP7zU9LCUY5Xh8l/CQi0Rbek+QaHBRoUP2vz/RtFfINTMp7fy4N/8pbzJfHi9Lr9oVImW7mR/FOCEAAA",
+    "alt": "The lake seen between coconut palms from the garden"
   },
   "mood-dawn-mist": {
-    "src": "/media/mood-dawn-mist.webp",
-    "width": 1920,
-    "height": 1080,
-    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAkAA4BaJYwCdAC9VplscAD+wApSCoB2IO+2kOvBrZw5TSAf9F5R7Yyf1xOLaRxYtkXDU4AAAA==",
-    "alt": "Morning mist lifting off a quiet lake with reeds"
+    "src": "/media/resort-mood-dawn-mist.webp",
+    "width": 2390,
+    "height": 1585,
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAQCdASoQAAsAA4BaJbACdAB69rHAAP6rnaSPbYL+qRfFySdX4VLGODeFSlWQmagFfl9CF81BbVezX+OdDAur7kizkB7DM/NFifVQSR8LLafgoK6VXooHGaAAAA==",
+    "alt": "Cane chairs on the lawn beside a stepping-stone path"
   },
   "mood-dusk-hills": {
-    "src": "/media/mood-dusk-hills.webp",
-    "width": 1920,
-    "height": 1295,
-    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAsAA4BaJYwCdAEfkNcvKQAA/mpftRWYZN3rPlQhPeV43r2MlxV/SiemVuytCSXLsSIAmRADuhG1WhAAAA==",
-    "alt": "A rose-coloured evening sky over hills and calm water"
+    "src": "/media/resort-mood-dusk-hills.webp",
+    "width": 2400,
+    "height": 1350,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoQAAkAA4BaJYwAAuptPtiIAP63e5vZIM2Zf9CFh9FDHjykS3bYfq8ysO3LqDUCjPRF2uiJnt2wkdxjoiMDAAAA",
+    "alt": "Evening light on the lake and hills"
   },
   "mood-evening-boats": {
-    "src": "/media/mood-evening-boats.webp",
-    "width": 1920,
-    "height": 1280,
-    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAsAA4BaJaACdACyZM90mEAA/nhU1yjgcgoAErvW0/dMvbV8mOFTz3FLvMj1F0JKNl7f4xO/h3Oip7a/q+JA1zmxtykzvIeZAAAA",
-    "alt": "Rowing boats under a clouded sunset sky"
+    "src": "/media/resort-mood-evening-boats.webp",
+    "width": 2390,
+    "height": 1585,
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQAAsAA4BaJYgCdADdsPeGQAD+7MB3/vYBnvmzwnWDr1347WsV5pCm9d8NGkqR4VUmM/BNKrLF1QW4fy4x+pECjrp21Lj3FsfSWUBo7sNneHVubgAAAA==",
+    "alt": "The campfire circle and benches under the mango trees"
   },
   "mood-evening-fire": {
-    "src": "/media/mood-evening-fire.webp",
-    "width": 1920,
-    "height": 1280,
-    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJbACdADQRaYNjQAA/viTjkbvhgtMMuSfswxhw5yXqC4LnReefODuDjH/fjnQtpPgtn0u/pdZi3+SHF3bIdeX6GalnZGgA0iruE3anmqmOQYAAAA=",
-    "alt": "A wood fire glowing in the dark"
+    "src": "/media/resort-mood-evening-fire.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAwAA4BaJZQCdADcJ62zegAA/vXchSumf7i+Zbwcx/ehzYdPIliS/nCy5wTOSMD4Z7F8Lu/h1R9IzCgghbImIoYjfAAA",
+    "alt": "The cottages lit up at night under the palms"
   },
   "mood-evening-row": {
-    "src": "/media/mood-evening-row.webp",
-    "width": 1920,
-    "height": 1440,
-    "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAwAA4BaJaACdAEOZlsFUAD+mEwWOtgTEVHoOmkT7e6M0wpMDHPQdcHn4NKLF5S643Eb2TZgAA==",
-    "alt": "A rowing boat crossing rippled water in soft evening light"
+    "src": "/media/resort-mood-evening-row.webp",
+    "width": 2390,
+    "height": 1585,
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAsAA4BaJZQAAqrm02JYAAD+6eqF/ndI8TUXMNldyJGrlB0NWsfpeiDZA3qp4qhynfse53TerjTAAAA=",
+    "alt": "The open-sided dining hall with tables laid for guests"
   },
   "mood-golden-leaves": {
-    "src": "/media/mood-golden-leaves.webp",
-    "width": 1920,
-    "height": 1368,
-    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoQAAsAA4BaJbACdAYvXvImMiN0hQAA/vGAmwke5w3HBh6vhisfrsWICvCVlSm7Uz7N/xS5JcYSt8Tc8ApIrc7FCSu+AEIlv1n1e2OpxxtwwDcnV6NTNdUBaijMg6DSs0kAAA==",
-    "alt": "The low sun shining through a hanging branch of leaves"
+    "src": "/media/resort-mood-golden-leaves.webp",
+    "width": 2390,
+    "height": 1585,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJQBdgMXDlyqL2oAA/tJqowT7yJxhjg+ytopqNRPv1uDOhFyWlp/sjMgB4qE2jyfONhzUE2YAOLJfuyuqaWWYuTJicjfFaPFQAA==",
+    "alt": "The resort pool and loungers in late afternoon sun"
   },
   "mood-golden-forest": {
-    "src": "/media/mood-golden-forest.webp",
-    "width": 1920,
-    "height": 1280,
-    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJbACdADDtRmRQIAA/gkOIhL9TQxPkszXtAMU4LuWuLvHZQkjCZDTamqhVLZHaukfGsHxF9ljDcnw+W94YU0nn6+aKjDBDdHOfAAA",
-    "alt": "Warm light falling between the trunks of a woodland"
+    "src": "/media/resort-mood-golden-forest.webp",
+    "width": 2390,
+    "height": 1585,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAQCdASoQAAsAA4BaJQBWAB022PCAAPn8gzzZgrgJH5C9bJKW+CmFKGR4u7DpPEm9buYMAGsfFoVpDphwE7XKxbKxoyDucNAZLF4tBKMNXEvqZQAAAA==",
+    "alt": "The garden path past the cottages in warm light"
   },
   "mood-golden-palms": {
-    "src": "/media/mood-golden-palms.webp",
-    "width": 1920,
-    "height": 1440,
-    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAwAA4BaJQBOgCHfKnrmOAAA/vkXGq5fXgVkUP1S4JNXnc7LOjfjbjtoaDrwPtF/b6AWrLtLp16DXDCFbj7s3tHUJLBK5LhXtVoSij0AAA==",
-    "alt": "A red sun setting behind a stand of coconut palms"
+    "src": "/media/resort-mood-golden-palms.webp",
+    "width": 1800,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZwAD4tFfZfQ58a0AAP7eHgA/c778YZhvdgy+feSGtmxeJv8KqweJVbniNntesk+70Dal5cmSEqpKHTaHQd330WYeszTlMDfzrgWV3pjoWAAA",
+    "alt": "Coconut palms against a glowing evening sky"
   },
   "bg-home": {
     "src": "/media/bg-home.webp",
@@ -518,11 +518,11 @@
     "alt": ""
   },
   "pool-wide": {
-    "src": "/media/pool-wide.webp",
-    "width": 1500,
-    "height": 920,
-    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAoAA4BaJQBOgCHaw6IwRAD+h93ExEYBwDgGiRzavvnQode5Bxx9YPYojbuOc+cUHYFO6I4/I/6T8CsobzURYvXJoP3NwpzNeSJqUHABj6ckMAA=",
-    "alt": "The blue-tiled swimming pool and its steps among coconut palms"
+    "src": "/media/resort-pool-wide.webp",
+    "width": 1912,
+    "height": 1182,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAoAA4BaJZQC7AEC0wE/TszoAP7pjI4egKShE5YyNVi8R2CChaImxGp62l0V4CGtOMm95hgs2mVaAGrnPaAdFMWUmS76swxgAA==",
+    "alt": "The blue swimming pool with loungers, lawn and coconut palms"
   },
   "hero-house-wide": {
     "src": "/media/hero-house-wide.webp",
@@ -593,5 +593,75 @@
     "height": 900,
     "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAkAA4BaJYgCdAD0nTMSHgD9tzjOgSNvt8q0FnBGqEUz/00/thTX72zGtJkoCYZR0tcTAmMK05Uel3E1x3Wu0dUjAAAA",
     "alt": "Golden evening sky over the lake, with a wooded hill and a boat near the far shore"
+  },
+  "rouge-bed": {
+    "src": "/media/resort-rouge-bed.webp",
+    "width": 2250,
+    "height": 2280,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQABAAA4BaJagCdADw7DSH/pywAPl7WM4TsOXhosXKRiO6Hbp641X/wCXl3/hRcOnseA/f5+LtLet7sc5vIyGR90EqDcmG5wVRrULHTMVEyeC0Z2r1ZZQQAAA=",
+    "alt": "A freshly made double bed against the red brick wall of La Maison Rouge"
+  },
+  "pack-zipline": {
+    "src": "/media/resort-pack-zipline.webp",
+    "width": 1200,
+    "height": 880,
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwAgCdASoQAAwAA4BaJbACdAYtLKvFrFzigAD+bARSToCDvVKNgUZ4n/IdzOT+K8tbQ22zrqq9Vw0Xddcm0XYe+itIToYXeU8s0r6EAM1KZsrPBK1eo6pn5b3AttQPSze6CkK7LVsOYAAA",
+    "alt": "A guest smiling as she rides the zip line past a wooden tower and palms"
+  },
+  "pack-pool": {
+    "src": "/media/resort-pack-pool.webp",
+    "width": 1200,
+    "height": 880,
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQAAwAA4BaJbACdACqhw1EgAD+vm8479CLCc/FX6dBdVPCKwUSdzIbVsfAWHOyb6yvzEBLHEPu+oJcOChr43id77mOuLgpvJ/g/PfPbn1xsPM/eQAAAA==",
+    "alt": "Friends splashing each other in the pool under palms and parasols"
+  },
+  "pack-kayak": {
+    "src": "/media/resort-pack-kayak.webp",
+    "width": 1200,
+    "height": 880,
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAgCdASoQAAwAA4BaJQBOmT/WBfgAL4856YCIZgAA/I/m5K2CA/QXTTNR6cw4v5CH5voszAViKcQ3XZOWexTtt3y3bHRaG0MFhgGHlCSTQ5xgV8+8+raKzbIQtcniblAAAA==",
+    "alt": "Two guests paddling a yellow kayak on the lake below green hills"
+  },
+  "pack-volleyball": {
+    "src": "/media/resort-pack-volleyball.webp",
+    "width": 1200,
+    "height": 880,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAwAA4BaJbACdH8AGMPPnfmEoAD5PDiGOjgGKTKNLJ9pYrm0t8OapTdB9q/fb0YllFUiquGAFXi3iu1kGACnzThojqB9bWAbRnngAAA=",
+    "alt": "Friends playing volleyball on the lawn under a blue sky"
+  },
+  "glass-house-sunset": {
+    "src": "/media/resort-glass-house-sunset-2.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAwAA4BaJQBdgCKUfXPegEAA/tHMq+UVX+feDlsq6/Bp7l6xrCfedfYJKusuDrD6fzuAHYHnWcdTHEwLcakD52yVQo1xUJoH6MmkxlFS8UAAAAA=",
+    "alt": "Maison de Verre, the A-frame glass house among palms under an evening sky"
+  },
+  "glass-house-bedroom": {
+    "src": "/media/resort-glass-house-bedroom.webp",
+    "width": 2250,
+    "height": 2250,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQABAAA4BaJYgCdAYvXWLezql3wADaNEtYjzMeo1/ikH8CdqryOP7cqMQxZC95oEhk14brR7MP2w07i2kO0EwYC3h3+SAHc4ktbYq0uAA=",
+    "alt": "Inside Maison de Verre, a double bed under the sloping roof and a ladder up to the loft"
+  },
+  "rouge-cottages": {
+    "src": "/media/resort-rouge-cottages-3.webp",
+    "width": 1800,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZQDG9CBj+K8f6D4wH9h5EzSgAP7rgEmOdzW8dkUOPJzX0yzrE7aZ2BZ2o+Ztv6AeDzK6fdS2AQzoOFLewZjpw+goYT5DAJsXT8JXCvlpEIP4AAmDgAAA",
+    "alt": "The glass house and red brick cottages beneath tall coconut palms"
+  },
+  "villa-garden": {
+    "src": "/media/resort-villa-garden-2.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAwAA4BaJQBOgMXI5cFVpdlwAP6lgoi6FqK19NxQRlZcJN3NvDHVbKCguxkI1v5jP5nY0XC4GoG4dTpkv97E0FJppIkABHne9+AA",
+    "alt": "Le Rocher Villa raised on stilts above a rocky bank among mango and palm trees"
+  },
+  "about-resort-path": {
+    "src": "/media/resort-about-resort-path-3.webp",
+    "width": 2400,
+    "height": 1800,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAQCdASoQAAwAA4BaJYwAARXta4AA/k03cIeEwUNm451Ov4R6rztOwm+4X8wjQvbJU+VGqrBKtRu+hrXJa5zSaqZDohaS9nB1L2xAAAA=",
+    "alt": "The A-frame glass house and red brick cottages beside a red earth path under mango trees"
   }
 }

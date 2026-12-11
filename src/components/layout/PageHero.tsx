@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import JsonLd from "@/components/seo/JsonLd";
@@ -7,16 +8,32 @@ import { breadcrumbJsonLd } from "@/lib/seo";
 
 interface PageHeroProps {
   image?: MediaId;
+  /** A picture served from /public, used in place of a catalogue image. */
+  photo?: string;
   title: string;
   lead?: string;
   trail: readonly { name: string; path: string }[];
   children?: ReactNode;
 }
 
-export default function PageHero({ image, title, lead, trail, children }: PageHeroProps) {
+export default function PageHero({ image, photo, title, lead, trail, children }: PageHeroProps) {
   return (
     <header className="page-hero over-photo">
-      {image && <Backdrop id={image} eager />}
+      {photo ? (
+        <div className="backdrop" aria-hidden="true">
+          <Image
+            src={photo}
+            alt=""
+            fill
+            preload
+            sizes="100vw"
+            quality={70}
+            style={{ objectPosition: "center 55%" }}
+          />
+        </div>
+      ) : (
+        image && <Backdrop id={image} eager />
+      )}
       <div className="wrap">
         <JsonLd data={breadcrumbJsonLd(trail)} />
         <nav aria-label="Breadcrumb">

@@ -1,19 +1,18 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import { useState } from "react";
 import PeopleField from "@/components/ui/PeopleField";
 import Stepper from "@/components/ui/Stepper";
 import { CHILD_RULE, type Package } from "@/lib/booking/catalog";
 import { quote, rupees } from "@/lib/pricing";
-import { addItem, setDrawer, useToday, useTrip } from "@/lib/store";
+import { useToday, useTrip } from "@/lib/store";
+import { BOOKING_NOTE, openBookingOnWhatsApp } from "@/lib/whatsappBooking";
 import { useAddons } from "./AddonContext";
 import AddonPicker from "./AddonPicker";
 import LegalNote from "./LegalNote";
 
 /** Headcount, add-ons, a live estimate and the two actions. `full` adds the date. */
 export default function PackageBooking({ pack, full }: { pack: Package; full?: boolean }) {
-  const router = useRouter();
   const trip = useTrip();
   const today = useToday();
   const [adultsPick, setAdults] = useState<number>();
@@ -26,11 +25,18 @@ export default function PackageBooking({ pack, full }: { pack: Package; full?: b
   const date = datePick ?? (trip.date >= today ? trip.date : "");
   const short = pack.min && adults + children < pack.min;
 
-  const item = { type: "package" as const, slug: pack.slug, date, adults, children, infants, addons };
+  const item = {
+    type: "package" as const,
+    slug: pack.slug,
+    date,
+    adults,
+    children,
+    infants,
+    addons,
+  };
   const estimate = quote([{ ...item, id: "preview" }], today).total;
 
   const blocked = Boolean(short) || adults < 1 || Boolean(date && date < today);
-  const add = () => addItem(item);
 
   return (
     <div className="booking-box">
@@ -76,27 +82,14 @@ export default function PackageBooking({ pack, full }: { pack: Package; full?: b
       <div className="actions" data-avoid-float>
         <button
           type="button"
-          className="btn btn-line"
-          disabled={blocked}
-          onClick={() => {
-            add();
-            setDrawer(true);
-          }}
-        >
-          Add to cart
-        </button>
-        <button
-          type="button"
           className="btn btn-solid"
           disabled={blocked}
-          onClick={() => {
-            add();
-            router.push("/checkout");
-          }}
+          onClick={() => openBookingOnWhatsApp([{ ...item, id: "wa" }], today)}
         >
-          Book now
+          Book on WhatsApp
         </button>
       </div>
+      <p className="fine">{BOOKING_NOTE}</p>
       <LegalNote />
     </div>
   );

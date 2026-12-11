@@ -2,99 +2,73 @@
 
 import { type FormEvent, useState } from "react";
 import { resort } from "@/data/resort";
-import { formatDate } from "@/lib/dates";
-import { type EnquiryPayload, toMessage, validateEnquiry } from "@/lib/enquiry";
 import { whatsappLink } from "@/lib/whatsapp";
-import Turnstile from "./Turnstile";
 
 interface EnquiryFormProps {
   kind?: "enquiry" | "story";
   stayOptions?: readonly string[];
-  defaultStay?: string;
 }
 
-type Status =
-  | { state: "idle" | "sending" | "sent" }
-  | { state: "fallback" | "error"; whatsapp: string; email: string };
+const TYPES = [
+  "Accommodation",
+  "Day Out Package",
+  "Activities",
+  "Group Booking",
+  "General Enquiry",
+] as const;
 
-export default function EnquiryForm({
-  kind = "enquiry",
-  stayOptions = [],
-  defaultStay = "",
-}: EnquiryFormProps) {
-  const [status, setStatus] = useState<Status>({ state: "idle" });
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+/** Contact enquiry. It opens WhatsApp with the message ready; nothing is stored or emailed. */
+export default function EnquiryForm({ kind = "enquiry", stayOptions = [] }: EnquiryFormProps) {
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [attempt, setAttempt] = useState(0);
+  const [opened, setOpened] = useState(false);
   const story = kind === "story";
 
-  const submit = async (event: FormEvent<HTMLFormElement>) => {
+  const submit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const form = event.currentTarget;
-    const data = Object.fromEntries(new FormData(form)) as unknown as EnquiryPayload;
-    data.kind = kind;
-    const { checkin, checkout } = data as EnquiryPayload & { checkin?: string; checkout?: string };
-    data.dates = [
-      checkin && `from ${formatDate(checkin)}`,
-      checkout && `to ${formatDate(checkout)}`,
-    ]
-      .filter(Boolean)
-      .join(" ");
-    const { adults, children } = data as EnquiryPayload & { adults?: string; children?: string };
-    data.guests = [
-      adults && `${adults} ${adults === "1" ? "adult" : "adults"}`,
-      children && children !== "0" && `${children} ${children === "1" ? "child" : "children"}`,
-    ]
-      .filter(Boolean)
-      .join(", ");
-    const problems: Record<string, string> = { ...validateEnquiry(data) };
-    if (checkin && checkout && checkout <= checkin) {
-      problems.checkout = "Check-out must be after check-in.";
-    }
+    const d = Object.fromEntries(new FormData(form)) as Record<string, string>;
+    const problems: Record<string, string> = {};
+    if (d.name.trim().length < 2) problems.name = "Please tell us your name.";
+    if (d.phone.replace(/\D/g, "").length < 8)
+      problems.phone = "Please enter a phone number we can reach.";
+    if (d.email.trim() && !EMAIL.test(d.email.trim()))
+      problems.email = "That email looks incomplete.";
+    if (d.message.trim().length < 5) problems.message = "Please write a short message.";
     setErrors(problems);
     const first = Object.keys(problems)[0];
     if (first) {
       form.querySelector<HTMLElement>(`[name="${first}"]`)?.focus();
       return;
     }
-    setStatus({ state: "sending" });
-    setErrors({});
-    const fallback = {
-      whatsapp: whatsappLink(toMessage(data)),
-      email: `mailto:${resort.email}?subject=${encodeURIComponent(story ? "My stay" : "Enquiry")}&body=${encodeURIComponent(toMessage(data))}`,
-    };
-    try {
-      const response = await fetch("/api/enquiry", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
-      });
-      const result: { sent?: boolean; reason?: string } = await response.json().catch(() => ({}));
-      setAttempt((n) => n + 1);
-      if (result.sent) {
-        form.reset();
-        setStatus({ state: "sent" });
-      } else {
-        // Email not set up: hand the message to WhatsApp instead.
-        setStatus({
-          state: result.reason === "not_configured" ? "fallback" : "error",
-          ...fallback,
-        });
-      }
-    } catch {
-      setStatus({ state: "error", ...fallback });
-    }
+    const lines = story
+      ? [
+          `Hello ${resort.name}! I would like to share my story.`,
+          `Name: ${d.name}`,
+          `Phone: ${d.phone}`,
+          ...(d.email.trim() ? [`Email: ${d.email}`] : []),
+          ...(d.stay ? [`Where I stayed: ${d.stay}`] : []),
+          "",
+          d.message,
+          "",
+          "Thank you!",
+        ]
+      : [
+          `Hello ${resort.name}!`,
+          "",
+          `Name: ${d.name}`,
+          `Phone: ${d.phone}`,
+          ...(d.email.trim() ? [`Email: ${d.email}`] : []),
+          `Enquiry type: ${d.type}`,
+          `Message: ${d.message}`,
+          "",
+          "Thank you!",
+        ];
+    window.open(whatsappLink(lines.join("\n")), "_blank", "noopener,noreferrer");
+    setOpened(true);
   };
 
-  const describe = (name: string) => ({
-    "aria-invalid": !!errors[name],
-    "aria-describedby": errors[name] ? `${kind}-${name}-error` : undefined,
-  });
-  const problem = (name: string) =>
-    errors[name] && (
-      <em className="warn" id={`${kind}-${name}-error`}>
-        {errors[name]}
-      </em>
-    );
   const field = (
     name: string,
     label: string,
@@ -106,29 +80,16 @@ export default function EnquiryForm({
           {label}
           {props.required && <span aria-hidden="true"> *</span>}
         </span>
-        <input name={name} {...describe(name)} {...props} />
+        <input name={name} aria-invalid={!!errors[name]} {...props} />
       </label>
-      {problem(name)}
+      {errors[name] && <em className="warn">{errors[name]}</em>}
     </div>
   );
-  const select = (name: string, label: string, options: readonly string[], initial = "") => (
-    <label className="field">
-      <span>{label}</span>
-      <select name={name} defaultValue={initial}>
-        <option value="">Select</option>
-        {options.map((option) => (
-          <option key={option}>{option}</option>
-        ))}
-      </select>
-    </label>
-  );
-  const count = (from: number, to: number) =>
-    Array.from({ length: to - from + 1 }, (_, i) => String(from + i));
 
   return (
     <form className="form" onSubmit={submit} noValidate>
       <div className="field-pair">
-        {field("name", "Your name", { autoComplete: "name", required: true })}
+        {field("name", "Full name", { autoComplete: "name", required: true })}
         {field("phone", "Phone number", {
           type: "tel",
           autoComplete: "tel",
@@ -136,80 +97,49 @@ export default function EnquiryForm({
           required: true,
         })}
       </div>
-      <div className={stayOptions.length > 0 ? "field-pair" : undefined}>
+      <div className="field-pair">
         {field("email", "Email", { type: "email", autoComplete: "email" })}
-        {stayOptions.length > 0 &&
-          select("stay", story ? "Where you stayed" : "Interested in", stayOptions, defaultStay)}
+        {story ? (
+          <label className="field">
+            <span>Where you stayed</span>
+            <select name="stay" defaultValue="">
+              <option value="">Select</option>
+              {stayOptions.map((o) => (
+                <option key={o}>{o}</option>
+              ))}
+            </select>
+          </label>
+        ) : (
+          <label className="field">
+            <span>Enquiry type</span>
+            <select name="type" defaultValue={TYPES[4]}>
+              {TYPES.map((o) => (
+                <option key={o}>{o}</option>
+              ))}
+            </select>
+          </label>
+        )}
       </div>
-      {!story && (
-        <>
-          <div className="field-pair">
-            {field("checkin", "Check-in date", { type: "date" })}
-            {field("checkout", "Check-out date", { type: "date" })}
-          </div>
-          <div className="field-pair">
-            {select("adults", "Adults", count(1, 20))}
-            {select("children", "Children", count(0, 10))}
-          </div>
-        </>
-      )}
       <div>
         <label className="field">
           <span>
             {story ? "Your story" : "Message"}
             <span aria-hidden="true"> *</span>
           </span>
-          <textarea name="message" rows={4} required {...describe("message")} />
+          <textarea name="message" rows={4} required aria-invalid={!!errors.message} />
         </label>
-        {problem("message")}
+        {errors.message && <em className="warn">{errors.message}</em>}
       </div>
-      {story && (
-        <p className="fine">
-          By sending this you agree that we may contact you about publishing it with your name.
-        </p>
-      )}
-      <Turnstile attempt={attempt} />
-      {/* Honeypot: people never see it, bots tend to fill it. */}
-      <input
-        name="company"
-        tabIndex={-1}
-        autoComplete="off"
-        aria-hidden="true"
-        style={{ position: "absolute", left: "-9999px" }}
-      />
       <div data-avoid-float>
-        <button type="submit" className="btn btn-solid" disabled={status.state === "sending"}>
-          {status.state === "sending" ? "Sending…" : story ? "Share your story" : "Send message"}
+        <button type="submit" className="btn btn-solid">
+          Send on WhatsApp
         </button>
       </div>
-      <div role="status" aria-live="polite">
-        {status.state === "sent" && (
-          <p className="notice">Thank you. Your message has been emailed to the team.</p>
-        )}
-        {(status.state === "fallback" || status.state === "error") && (
-          <div className="notice stack">
-            <p>
-              <strong>Your message has not been sent yet.</strong>{" "}
-              {status.state === "fallback"
-                ? "Send it on WhatsApp or from your own email, with the details already filled in."
-                : "Something went wrong. Please use WhatsApp or email instead."}
-            </p>
-            <div className="actions" data-avoid-float>
-              <a
-                className="btn btn-solid"
-                href={status.whatsapp}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Send on WhatsApp
-              </a>
-              <a className="btn btn-line" href={status.email}>
-                Send by email
-              </a>
-            </div>
-          </div>
-        )}
-      </div>
+      <p className="fine" role="status">
+        {opened
+          ? "WhatsApp should have opened with your message. Press send there to reach the resort."
+          : "This opens WhatsApp with your message ready to send. Nothing is sent until you press send there."}
+      </p>
     </form>
   );
 }

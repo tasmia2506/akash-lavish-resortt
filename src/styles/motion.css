@@ -1,0 +1,513 @@
+/* Scroll animations and phone layout fixes.
+   Left unlayered on purpose, so these win over the layered page styles. */
+
+/* ---------- Opening text ----------
+   Headline text at the top of a page comes into focus on load.
+   Text further down is handled by ScrollText.tsx as you scroll. */
+@media (prefers-reduced-motion: no-preference) {
+  .lp-hero-copy > *,
+  .page-hero :is(h1, p, .crumbs),
+  .pk-hero-copy > * {
+    animation: lens-in 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .lp-hero-copy > :nth-child(2),
+  .page-hero h1,
+  .pk-hero-copy > :nth-child(2) {
+    animation-delay: 0.12s;
+  }
+  .lp-hero-copy > :nth-child(3),
+  .page-hero p,
+  .pk-hero-copy > :nth-child(3) {
+    animation-delay: 0.24s;
+  }
+}
+
+@keyframes lens-in {
+  from {
+    opacity: 0;
+    translate: 0 1.75rem;
+    filter: blur(10px);
+  }
+}
+
+/* ---------- Tablets and phones ---------- */
+@media (max-width: 800px) {
+  /* Breadcrumb links need a finger-sized target */
+  .crumbs a {
+    display: inline-block;
+    padding-block: 0.45rem;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Day out hero: intro and button take the full width, one under the other */
+  .pk-head .pk-hero {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto auto;
+  }
+  .pk-head .pk-hero-copy .pk-lead {
+    grid-column: 1;
+    margin-left: 0;
+    font-size: 1.15rem;
+  }
+  .pk-head .pk-hero-copy .lp-pill {
+    grid-column: 1;
+    grid-row: 4;
+    justify-self: start;
+    margin-top: 1rem;
+  }
+  .pk-tabs a {
+    padding-inline: 0.5rem;
+    font-size: 0.9rem;
+  }
+  .pk-actions > * {
+    justify-content: center;
+    min-width: 7rem;
+    padding-inline: 1.4rem;
+  }
+
+  /* Experience hero: buttons in one swipeable row */
+  .xp-hero h1 {
+    font-size: 1.9rem;
+  }
+  .xp-hero .xp-jump {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .xp-hero .xp-jump a {
+    flex: none;
+    padding: 0.65rem 1rem;
+    font-size: 0.82rem;
+  }
+
+  /* Contact: slim rows in place of tall cards */
+  .ct-page .contact-list a {
+    flex-direction: row;
+    align-items: center;
+    padding: 0.9rem 1rem;
+    border-radius: 18px;
+  }
+  .ct-page .contact-list a > span:last-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  /* Contact forms: one field per line */
+  .ct-card .field-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Menu and About */
+  .dm-items {
+    font-size: 0.9rem;
+  }
+  .dm-cta-actions {
+    flex-direction: column;
+    align-self: stretch;
+  }
+  .dm-pill {
+    justify-content: center;
+  }
+  .ab-head h1 {
+    font-size: clamp(3.2rem, 17vw, 5rem);
+  }
+  .ab-statement {
+    font-size: 1.3rem;
+  }
+  .ab-mark {
+    font-size: 15vw;
+  }
+  .ab-grid {
+    row-gap: 1.25rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .dm-items {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---------- Book now ---------- */
+.book-now.book-now {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.1rem;
+  min-height: 3.25rem;
+  padding: 0.35rem 0.4rem 0.35rem 1.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: #606c38;
+  color: #fefae0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 12px 22px -12px rgb(40 54 24 / 0.7);
+  transition:
+    background 0.25s,
+    transform 0.25s;
+}
+.book-now.book-now:hover {
+  background: #283618;
+  transform: translateY(-2px);
+}
+.book-arrow {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: #fefae0;
+  color: #283618;
+  font-size: 1.15rem;
+  transition: translate 0.25s;
+}
+.book-now:hover .book-arrow {
+  translate: 3px 0;
+}
+/* View stay and View package: the same shape, in outline */
+.book-now.book-now + a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.1rem;
+  min-height: 3.25rem;
+  padding: 0.25rem 0.3rem 0.25rem 1.6rem;
+  border: 2px solid #606c38;
+  border-radius: 999px;
+  background: transparent;
+  color: #283618;
+  font-size: 0.95rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition:
+    background 0.25s,
+    color 0.25s,
+    transform 0.25s;
+}
+.book-now.book-now + a::after {
+  content: "\2192";
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: #606c38;
+  color: #fefae0;
+  font-size: 1.15rem;
+  transition: translate 0.25s;
+}
+.book-now.book-now + a:hover {
+  background: #606c38;
+  color: #fefae0;
+  transform: translateY(-2px);
+}
+.book-now.book-now + a:hover::after {
+  background: #fefae0;
+  color: #283618;
+  translate: 3px 0;
+}
+.st-part-actions .book-now.book-now + a {
+  border-color: #fefae0;
+  color: #fefae0;
+}
+.st-part-actions .book-now.book-now + a::after {
+  background: #fefae0;
+  color: #283618;
+}
+.st-part-actions .book-now.book-now + a:hover {
+  background: #fefae0;
+  color: #283618;
+}
+.st-part-actions .book-now.book-now + a:hover::after {
+  background: #606c38;
+  color: #fefae0;
+}
+/* On dark ground the button turns light */
+.st-part-actions .book-now.book-now,
+.act-text .book-now.book-now {
+  background: #fefae0;
+  color: #283618;
+}
+.st-part-actions .book-arrow,
+.act-text .book-arrow {
+  background: #606c38;
+  color: #fefae0;
+}
+
+/* Home hero: second button filled Black Forest */
+.lp-hero .lp-hero-cta .lp-pill-line {
+  border-color: #283618;
+  background: #283618;
+  color: #fefae0;
+}
+.lp-hero .lp-hero-cta .lp-pill-line:hover {
+  border-color: #fefae0;
+  background: #606c38;
+}
+
+/* Dining: keep the tiered stand in view and the breakfast sign out of the High tea plate */
+.dm .dm-dish:nth-child(3) .dm-plate img {
+  object-position: left center !important;
+  transform: scale(1.4) !important;
+  transform-origin: 8% 70%;
+}
+
+/* ---------- Footer ---------- */
+.ft {
+  padding: clamp(3rem, 6vw, 5rem) clamp(1.25rem, 3.5vw, 3rem) 1.75rem;
+  background: radial-gradient(120% 90% at 0% 0%, #2f401d 0%, #1a230f 60%);
+  color: #fefae0;
+}
+.ft-cols {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr 1.25fr 1.35fr;
+  gap: 2.5rem clamp(1.5rem, 3vw, 3rem);
+}
+.ft h2 {
+  margin: 0 0 1.35rem;
+  font-family: var(--font-display), serif;
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: 500;
+  color: #fefae0;
+}
+.ft ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ft a {
+  color: rgb(254 250 224 / 0.82);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.ft a:hover {
+  color: #fff;
+}
+.ft-brand img {
+  width: 150px;
+  height: auto;
+}
+.ft-brand p {
+  max-width: 30ch;
+  margin: 1rem 0 1.5rem;
+  color: rgb(254 250 224 / 0.7);
+}
+.ft .ft-book {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.35rem 0.4rem 0.35rem 1.4rem;
+  border-radius: 999px;
+  background: #fefae0;
+  color: #283618;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.ft-book span {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background: #606c38;
+  color: #fefae0;
+  transition: translate 0.25s;
+}
+.ft-book:hover span {
+  translate: 3px 0;
+}
+.ft-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.35rem;
+}
+.ft-links a::after {
+  content: "\2192";
+  margin-left: 0.5rem;
+  opacity: 0;
+  translate: -6px 0;
+  transition:
+    opacity 0.2s,
+    translate 0.2s;
+}
+.ft-links a:hover::after,
+.ft-links a:focus-visible::after {
+  opacity: 1;
+  translate: 0 0;
+}
+.ft-contacts li + li {
+  margin-top: 0.9rem;
+}
+.ft-contacts a {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+.ft-contacts a > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+.ft-contacts small {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgb(254 250 224 / 0.5);
+}
+.ft-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid rgb(254 250 224 / 0.2);
+  border-radius: 50%;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.ft-contacts a:hover .ft-icon {
+  background: #fefae0;
+  color: #283618;
+}
+.ft-map {
+  overflow: hidden;
+  border: 1px solid rgb(254 250 224 / 0.16);
+  border-radius: 20px;
+  background: rgb(254 250 224 / 0.05);
+}
+.ft-map .map {
+  position: relative;
+  height: 10rem;
+  min-height: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  aspect-ratio: auto;
+}
+.ft-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.ft-map .map-ask {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.7rem;
+  height: 100%;
+  padding: 0.75rem 1rem;
+  text-align: center;
+}
+.ft-map .map-ask p {
+  max-width: 32ch;
+  margin: 0;
+  font-size: 0.75rem;
+  color: rgb(254 250 224 / 0.65);
+}
+.ft-map .map-ask .btn {
+  min-height: 2.25rem;
+  padding: 0.35rem 1.2rem;
+  border: 0;
+  background: #606c38;
+  color: #fefae0;
+  font-size: 0.8rem;
+}
+.ft-directions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1rem;
+  border-top: 1px solid rgb(254 250 224 / 0.16);
+  font-size: 0.8rem;
+}
+.ft-directions span {
+  flex: 1;
+  line-height: 1.35;
+}
+.ft-directions svg {
+  flex: none;
+}
+.ft-directions b {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ft-word {
+  margin-top: 2rem;
+  font-family: var(--font-display), serif;
+  font-size: 15.5vw;
+  line-height: 0.9;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  background: linear-gradient(rgb(254 250 224 / 0.16), rgb(254 250 224 / 0.02));
+  background-clip: text;
+  color: transparent;
+  user-select: none;
+}
+.ft-end {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-top: 1.25rem;
+  /* Room for the chat and WhatsApp buttons */
+  padding: 1.5rem 4rem 0 0;
+  border-top: 1px solid rgb(254 250 224 / 0.12);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgb(254 250 224 / 0.55);
+}
+.ft-end p {
+  margin: 0;
+}
+.ft-end p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.ft-end ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+}
+@media (max-width: 1100px) {
+  .ft-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .ft-cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ft-links {
+    columns: 2;
+  }
+  .ft-end {
+    padding-right: 3.5rem;
+  }
+}
+
+/* Room photo thumbnails wrap onto a second line, so they never widen the page */
+.st-part-gallery {
+  grid-template-columns: minmax(0, 1fr);
+}
+.st-part-shots {
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+/* About us: the tall photo of the glass house */
+.ab-detail .ab-detail-photo {
+  aspect-ratio: 4 / 5;
+}
+.ab-detail-photo img {
+  object-position: center 40%;
+  border-radius: 18px;
+}

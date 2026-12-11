@@ -17,9 +17,14 @@ export default function ActivityCard({
           <span className="act-tag">{activity.addon ? "Add-on" : "Included"}</span>
           <h3>{activity.name}</h3>
           <p>{activity.line}</p>
-          <button type="button" className="btn btn-light" onClick={onBook}>
-            {activity.addon ? "Add to cart" : "Book"}
+          <button type="button" className={activity.addon ? "btn btn-light" : "btn book-now"} onClick={onBook}>
+            {activity.addon ? "Add to cart" : "Book now"}
             <span className="visually-hidden"> {activity.name}</span>
+            {!activity.addon && (
+              <span className="book-arrow" aria-hidden="true">
+                &rarr;
+              </span>
+            )}
           </button>
         </div>
       </article>

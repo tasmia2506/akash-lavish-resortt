@@ -9,6 +9,7 @@ import sharp from "sharp";
 import { extendHero } from "./hero-extend.mjs";
 import { wideWater } from "./water-wide.mjs";
 import { fillPool } from "./pool-water.mjs";
+import { addResortPhotos } from "./resort-photos.mjs";
 
 const SRC = "public/images";
 const OUT = "public/media";
@@ -386,8 +387,10 @@ manifest["film-poster"] = {
   alt: manifest["lake-sunset-hills"].alt,
 };
 
+await addResortPhotos(manifest);
+
 for (const [name, id] of Object.entries(ogSources)) {
-  await sharp(`${OUT}/${id}.webp`)
+  await sharp(`public${manifest[id].src}`)
     .resize(1200, 630, { fit: "cover" })
     .jpeg({ quality: 76 })
     .toFile(`${OG_OUT}/${name}.jpg`);

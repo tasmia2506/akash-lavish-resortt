@@ -35,7 +35,7 @@
     overflow: hidden;
     border-radius: 18px;
     background: var(--ink-soft);
-    box-shadow: 0 30px 50px -28px rgb(0 0 0 / 0.7);
+    box-shadow: 0 30px 50px -28px rgb(40 54 24 / 0.7);
     transition: translate 0.35s var(--ease);
   }
   .plane-face img {
@@ -50,7 +50,7 @@
     font-family: var(--font-display), serif;
     font-size: 1.6rem;
     line-height: 1.05;
-    text-shadow: 0 1px 16px rgb(0 0 0 / 0.9);
+    text-shadow: 0 1px 16px rgb(40 54 24 / 0.9);
     text-align: left;
   }
   .lightbox {
@@ -75,7 +75,7 @@
     justify-content: space-between;
     gap: 1rem;
     padding: 0.8rem 1.2rem;
-    background: #000;
+    background: #283618;
     min-height: 9vh;
   }
   .lightbox-stage {
@@ -92,7 +92,7 @@
     padding-inline: 1rem;
     border-radius: 100px;
     cursor: pointer;
-    border: 1px solid rgb(248 246 241 / 0.34);
+    border: 1px solid rgb(254 250 224 / 0.34);
   }
 
   .map {
@@ -153,8 +153,8 @@
   }
   .grounds {
     background:
-      radial-gradient(circle at 12% 18%, rgb(168 147 122 / 0.2), transparent 40%),
-      radial-gradient(circle at 88% 80%, rgb(168 147 122 / 0.22), transparent 42%), var(--ivory);
+      radial-gradient(circle at 12% 18%, rgb(96 108 56 / 0.2), transparent 40%),
+      radial-gradient(circle at 88% 80%, rgb(96 108 56 / 0.22), transparent 42%), var(--ivory);
     color: var(--ink);
   }
 
@@ -173,7 +173,7 @@
     height: 580px;
     margin-inline: auto;
     perspective: 2200px;
-    filter: drop-shadow(0 30px 40px rgb(31 31 28 / 0.35));
+    filter: drop-shadow(0 30px 40px rgb(40 54 24 / 0.35));
   }
   .page-face {
     position: absolute;
@@ -198,12 +198,12 @@
   .page-face.left,
   .leaf .back {
     border-radius: 18px 3px 3px 18px;
-    box-shadow: inset -34px 0 40px -34px rgb(31 31 28 / 0.4);
+    box-shadow: inset -34px 0 40px -34px rgb(40 54 24 / 0.4);
   }
   .page-face.right,
   .leaf .front {
     border-radius: 3px 18px 18px 3px;
-    box-shadow: inset 34px 0 40px -34px rgb(31 31 28 / 0.4);
+    box-shadow: inset 34px 0 40px -34px rgb(40 54 24 / 0.4);
   }
   .page-face.base.left {
     left: 0;
@@ -349,10 +349,9 @@
     bottom: 10px;
     left: 10px;
     padding: 0.7rem 0.95rem;
-    border: 1px solid rgb(255 255 255 / 0.3);
+    border: 1px solid rgb(254 250 224 / 0.3);
     border-radius: 16px;
-    background: rgb(31 31 28 / 0.34);
-    backdrop-filter: blur(14px) saturate(140%);
+    background: rgb(40 54 24 / 0.8);
     text-shadow: none;
   }
   .photo-section .book-controls button {

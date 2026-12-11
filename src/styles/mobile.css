@@ -1,0 +1,139 @@
+/* Phone and tablet fixes. Imported last and left out of any layer, so it wins over the rest. */
+
+/* Pages that open on cream (no photograph behind the header) need a solid header. */
+body:has(main .section.top) .nav {
+  background: rgb(40 54 24);
+}
+
+@media (max-width: 899px) {
+  /* Under 16px, iPhones zoom the whole page when a field is tapped. */
+  input:not([type="checkbox"], [type="radio"]),
+  select,
+  textarea,
+  .book-cell input,
+  .chat-form input {
+    font-size: 16px;
+  }
+  .book-cell input {
+    min-height: 44px;
+  }
+
+  /* Finger-sized controls */
+  .resbox .stepper button {
+    width: 40px;
+    height: 40px;
+  }
+  .resbox .actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .atlas-list button {
+    min-height: 40px;
+  }
+  .pin::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+  }
+  .page-face a,
+  .ft-end a {
+    display: inline-block;
+    padding-block: 0.45rem;
+  }
+
+  /* Breadcrumbs on one baseline */
+  .crumbs {
+    align-items: center;
+  }
+  .crumbs li {
+    display: flex;
+    align-items: center;
+  }
+
+  /* Readable small print */
+  .appbar a {
+    font-size: 0.75rem;
+  }
+  .lp-eyebrow,
+  .st-eyebrow,
+  .stepper-label,
+  .resbox .stepper-label,
+  .book-cell > span,
+  .ft-contacts small,
+  .ft-end,
+  .ft-end p,
+  .ft-end a,
+  .act-tag,
+  .book-kicker {
+    font-size: 0.76rem;
+  }
+
+  /* Round off the pale backing behind the map, which showed square corners */
+  .grounds {
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 599px) {
+  /* A short cookie bar, with the chat buttons out of the way until it is answered */
+  .cookie {
+    left: 10px;
+    right: 10px;
+    width: auto;
+    padding: 0.65rem 0.75rem;
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+  .cookie .actions {
+    gap: 0.5rem;
+    margin-top: 0.45rem;
+  }
+  .cookie .btn {
+    min-height: 40px;
+    padding-block: 0.35rem;
+  }
+  html body:has(.cookie) .float {
+    display: none;
+  }
+
+  /* Day out hero button: even space on both sides of the label */
+  .pk-head .pk-hero-copy .lp-pill {
+    justify-content: center;
+    padding: 0.8rem 1.25rem;
+  }
+}
+
+@media (max-width: 560px) {
+  /* Experience pictures two by two, so the home page is much less of a scroll */
+  .lp-cards-4:has(.lp-moment) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .lp-moment figcaption {
+    padding: 0.55rem 0.7rem;
+    font-size: 0.85rem;
+  }
+
+  /* Shorter package cards */
+  #day-out .lp-pack {
+    grid-template-rows: 16rem 1fr;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 899px) {
+  /* The home page map kept a fixed 340px side column, which ran off narrow screens */
+  .lp-about-grounds .atlas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 359px) {
+  /* One date per row, so the whole date shows */
+  .book-cell:has(input[type="date"]) {
+    grid-column: 1 / -1;
+  }
+  .appbar a {
+    font-size: 0.68rem;
+  }
+}

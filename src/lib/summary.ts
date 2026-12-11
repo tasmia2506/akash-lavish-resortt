@@ -57,3 +57,30 @@ export function requestText(q: Quote, customer?: Customer): string {
     .filter(Boolean)
     .join("\n\n");
 }
+
+/** The message sent to the resort on WhatsApp. Nothing is booked until the resort replies. */
+export function whatsappBookingText(q: Quote): string {
+  const blocks = q.items.map((p) => {
+    const guests = p.item.type === "stay" ? [`Guests: ${p.item.guests}`] : [];
+    const people =
+      p.item.type === "package"
+        ? [`Adults: ${p.item.adults}`, `Children: ${p.item.children}`, `Under 6: ${p.item.infants}`]
+        : [];
+    return [
+      p.name,
+      `When: ${whenText(p)}`,
+      ...guests,
+      ...people,
+      ...(p.addons.length ? [`Add-ons: ${p.addons.join(", ")}`] : []),
+      `Estimate: ${rupees(p.total)}`,
+    ].join("\n");
+  });
+  return [
+    "Hello Akash Lavish Resort!",
+    "I would like to enquire about a booking.",
+    ...blocks,
+    `Estimated total: ${rupees(q.total)}`,
+    "Please share availability and further details.",
+    "Thank you!",
+  ].join("\n\n");
+}

@@ -1,25 +1,25 @@
-/* Ivory, sand beige, stone taupe and soft charcoal. */
+/* Three colours only: ivory, deep green, olive green. */
 :root {
-  --cream: #f8f6f1;
-  --taupe: #a8937a;
-  --charcoal: #2e2e2a;
+  --cream: #fefae0;
+  --taupe: #606c38;
+  --charcoal: #283618;
 
-  --night: #1f1f1c;
-  --muted: #69625a; /* muted text on ivory, AA */
-  --bronze: #74604a; /* accent text on ivory, AA */
-  --sand: #dcc8b1; /* accent text on charcoal */
-  --sand-pale: #ede3d6;
-  --on-taupe: #1f1f1c; /* text on taupe, AA */
-  --paper: #fffdf9;
-  --linen: #efe8dc;
+  --night: #283618;
+  --muted: #606c38; /* muted text on ivory, AA */
+  --bronze: #606c38; /* accent text on ivory, AA */
+  --sand: #fefae0; /* accent text on deep green */
+  --sand-pale: #fefae0;
+  --on-taupe: #fefae0; /* text on olive, AA */
+  --paper: #fefae0;
+  --linen: #fefae0;
 
   --gutter: clamp(1rem, 4.5vw, 4rem);
   --section: clamp(2.5rem, 5.5vw, 4.75rem);
   --radius: 10px;
   --ease: cubic-bezier(0.22, 0.7, 0.2, 1);
-  --shadow: 0 14px 40px rgb(31 31 28 / 0.16);
-  --neu: 3px 3px 8px rgb(46 46 42 / 0.16), -3px -3px 8px rgb(255 255 255 / 0.85);
-  --neu-in: inset 2px 2px 5px rgb(46 46 42 / 0.18), inset -2px -2px 5px rgb(255 255 255 / 0.8);
+  --shadow: 0 14px 40px rgb(40 54 24 / 0.16);
+  --neu: 3px 3px 8px rgb(40 54 24 / 0.16), -3px -3px 8px rgb(254 250 224 / 0.85);
+  --neu-in: inset 2px 2px 5px rgb(40 54 24 / 0.18), inset -2px -2px 5px rgb(254 250 224 / 0.8);
 
   /* Names used by the features carried over from the earlier site. */
   --ink: var(--charcoal);
@@ -43,6 +43,7 @@
     color: var(--charcoal);
     font-family: var(--font-text), system-ui, sans-serif;
     font-size: 1rem;
+    font-weight: 500;
     line-height: 1.7;
     /* Both families default to old-style figures; prices and dates need lining ones. */
     font-variant-numeric: lining-nums;
@@ -52,7 +53,7 @@
   h2,
   h3 {
     font-family: var(--font-display), Georgia, serif;
-    font-weight: 600;
+    font-weight: 700;
     line-height: 1.08;
     letter-spacing: -0.005em;
     text-wrap: balance;
@@ -247,14 +248,14 @@
     min-width: 0;
     min-height: 44px;
     padding: 0.55rem 0.75rem;
-    border: 1px solid rgb(46 46 42 / 0.28);
+    border: 1px solid rgb(40 54 24 / 0.28);
     border-radius: 8px;
     background: var(--paper);
     color: var(--charcoal);
     font: inherit;
   }
   .field [aria-invalid="true"] {
-    border-color: #8c2f2f;
+    border-color: #283618;
   }
   .field-pair {
     display: grid;
@@ -263,7 +264,7 @@
   }
   .warn {
     display: block;
-    color: #8c2f2f;
+    color: #283618;
     font-size: 0.88rem;
     font-style: normal;
     font-weight: 600;
@@ -400,7 +401,7 @@
     display: inline-block;
     padding: 0.4rem 0.85rem;
     border-radius: 999px;
-    border: 1px solid rgb(46 46 42 / 0.28);
+    border: 1px solid rgb(40 54 24 / 0.28);
     font-size: 0.86rem;
     cursor: pointer;
   }
@@ -435,10 +436,8 @@
   }
 
   .glass {
-    background: rgb(255 253 249 / 0.84);
-    border: 1px solid rgb(255 255 255 / 0.55);
-    backdrop-filter: blur(16px) saturate(1.2);
-    -webkit-backdrop-filter: blur(16px) saturate(1.2);
+    background: rgb(254 250 224);
+    border: 1px solid rgb(254 250 224 / 0.55);
     color: var(--charcoal);
   }
 
@@ -472,7 +471,7 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: linear-gradient(100deg, rgb(31 31 28 / 0.9) 20%, rgb(46 46 42 / 0.48));
+    background: linear-gradient(100deg, rgb(40 54 24 / 0.9) 20%, rgb(40 54 24 / 0.48));
   }
 
   .reveal {
@@ -509,3 +508,4 @@
     }
   }
 }
+

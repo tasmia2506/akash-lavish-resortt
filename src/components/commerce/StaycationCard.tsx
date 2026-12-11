@@ -1,6 +1,5 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { useState } from "react";
 import Icon from "@/components/ui/Icon";
@@ -11,14 +10,14 @@ import { CHILD_RULE, getPackage, included, mealsText, packages } from "@/lib/boo
 import { EXTRA_BED, type Stay } from "@/lib/booking/catalog";
 import { nextDay } from "@/lib/dates";
 import { quote, rupees } from "@/lib/pricing";
-import { addItem, setDrawer, useToday, useTrip } from "@/lib/store";
+import { useToday, useTrip } from "@/lib/store";
+import { BOOKING_NOTE, openBookingOnWhatsApp } from "@/lib/whatsappBooking";
 import AddonPicker from "./AddonPicker";
 import Carousel from "./Carousel";
 import LegalNote from "./LegalNote";
 
 /** One night in a stay together with an activity package, at the staycation rate. */
 export default function StaycationCard({ stay, eager }: { stay: Stay; eager?: boolean }) {
-  const router = useRouter();
   const trip = useTrip();
   const today = useToday();
   const [slug, setSlug] = useState(packages[1].slug);
@@ -67,8 +66,6 @@ export default function StaycationCard({ stay, eager }: { stay: Stay; eager?: bo
   const send = (then: () => void) => {
     setTried(true);
     if (problems.length) return;
-    addItem(visit);
-    addItem(night);
     then();
   };
 
@@ -185,21 +182,27 @@ export default function StaycationCard({ stay, eager }: { stay: Stay; eager?: bo
             ))}
         </div>
         <div className="actions" data-avoid-float>
-          <button type="button" className="btn btn-line" onClick={() => send(() => setDrawer(true))}>
-            Add to cart
-          </button>
           <button
             type="button"
             className="btn btn-solid"
-            onClick={() => send(() => router.push("/checkout"))}
+            onClick={() =>
+              send(() =>
+                openBookingOnWhatsApp(
+                  [
+                    { ...visit, id: "visit" },
+                    { ...night, id: "night" },
+                  ],
+                  today,
+                ),
+              )
+            }
           >
-            Book now
+            Book on WhatsApp
           </button>
         </div>
         <LegalNote />
-        <p className="fine">
-          {CHILD_RULE}
-        </p>
+        <p className="fine">{BOOKING_NOTE}</p>
+        <p className="fine">{CHILD_RULE}</p>
         <Link href={`/stays/${stay.slug}`} className="more-link">
           More about this stay
           <Icon name="right" size={16} />

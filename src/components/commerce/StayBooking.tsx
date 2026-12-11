@@ -1,20 +1,18 @@
 "use client";
 
-import { useRouter } from "next/navigation";
 import { useState } from "react";
 import Stepper from "@/components/ui/Stepper";
 import { EXTRA_BED, type Stay } from "@/lib/booking/catalog";
 import { nextDay } from "@/lib/dates";
 import { nightsBetween, quote, rupees } from "@/lib/pricing";
-import { addItem, setDrawer, useCart, useToday, useTrip } from "@/lib/store";
+import { useToday, useTrip } from "@/lib/store";
+import { BOOKING_NOTE, openBookingOnWhatsApp } from "@/lib/whatsappBooking";
 import { useAddons } from "./AddonContext";
 import AddonPicker from "./AddonPicker";
 
 /** Sticky booking panel with a live total. */
 export default function StayBooking({ stay }: { stay: Stay }) {
-  const router = useRouter();
   const trip = useTrip();
-  const cart = useCart();
   const today = useToday();
   const [inPick, setIn] = useState<string>();
   const [outPick, setOut] = useState<string>();
@@ -37,17 +35,13 @@ export default function StayBooking({ stay }: { stay: Stay }) {
     extraBeds,
     addons,
   };
-  const withPackage = cart.filter((i) => i.type === "package");
-  const preview = quote([...withPackage, { ...item, id: "preview" }], today).items.find(
-    (p) => p.item.id === "preview",
-  );
+  const preview = quote([{ ...item, id: "preview" }], today).items[0];
   const problems = preview?.problems ?? [];
   const nights = nightsBetween(checkIn, checkOut);
 
   const send = (then: () => void) => {
     setTried(true);
     if (problems.length) return;
-    addItem(item);
     then();
   };
 
@@ -134,17 +128,15 @@ export default function StayBooking({ stay }: { stay: Stay }) {
           ))}
       </div>
       <div className="actions">
-        <button type="button" className="btn btn-line" onClick={() => send(() => setDrawer(true))}>
-          Add to cart
-        </button>
         <button
           type="button"
           className="btn btn-solid"
-          onClick={() => send(() => router.push("/checkout"))}
+          onClick={() => send(() => openBookingOnWhatsApp([{ ...item, id: "wa" }], today))}
         >
-          Book now
+          Book on WhatsApp
         </button>
       </div>
+      <p className="fine">{BOOKING_NOTE}</p>
     </div>
   );
 }

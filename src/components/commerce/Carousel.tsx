@@ -57,7 +57,7 @@ export default function Carousel({
                 alt={asset.alt}
                 fill
                 sizes={sizes}
-                quality={60}
+                quality={90}
                 placeholder="blur"
                 blurDataURL={asset.blur}
                 loading={eager && i === 0 ? "eager" : "lazy"}

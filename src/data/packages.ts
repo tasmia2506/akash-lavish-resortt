@@ -17,7 +17,7 @@ export interface Package {
   meals: readonly string[];
   /** Minimum number of participants, if any. */
   min?: number;
-  /** Mood photography chosen for the package name, not of the resort; the first is the cover. */
+  /** Photographs of the resort; the first is the cover. */
   images: readonly MediaId[];
   line: string;
 }
@@ -34,7 +34,7 @@ export const packages: readonly Package[] = [
     child: 1200,
     meals: ["Breakfast", "Lunch", "High tea", "Dinner"],
     min: 5,
-    images: ["mood-horizon-mirror", "mood-horizon-island", "mood-horizon-boat"],
+    images: ["pack-zipline", "mood-horizon-mirror", "mood-horizon-island", "mood-horizon-boat"],
     line: "The longest day we offer: from the morning on the ropes to dinner after dark.",
   },
   {
@@ -47,7 +47,7 @@ export const packages: readonly Package[] = [
     adult: 1800,
     child: 1080,
     meals: [],
-    images: ["mood-dawn-kayak", "mood-dawn-mist", "mood-dusk-hills"],
+    images: ["pack-pool", "mood-dawn-mist", "mood-dawn-kayak", "mood-dusk-hills"],
     line: "A full day among the trees, finishing as the lake turns gold.",
   },
   {
@@ -60,7 +60,7 @@ export const packages: readonly Package[] = [
     adult: 1600,
     child: 960,
     meals: ["Welcome drink", "Lunch", "High tea", "Dinner"],
-    images: ["mood-evening-boats", "mood-evening-fire", "mood-evening-row"],
+    images: ["pack-kayak", "mood-evening-boats", "mood-evening-fire", "mood-evening-row"],
     line: "Arrive for the afternoon, stay for the sunset and dinner.",
   },
   {
@@ -73,7 +73,7 @@ export const packages: readonly Package[] = [
     adult: 1500,
     child: 900,
     meals: ["Welcome drink", "Lunch", "High tea"],
-    images: ["mood-golden-leaves", "mood-golden-forest", "mood-golden-palms"],
+    images: ["pack-volleyball", "mood-golden-leaves", "mood-golden-forest", "mood-golden-palms"],
     line: "Midday to early evening, ending on the best light of the day.",
   },
 ];

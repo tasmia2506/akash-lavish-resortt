@@ -60,7 +60,7 @@
     align-items: center;
     gap: 0.5rem;
     padding-left: 0.7rem;
-    border: 1px solid rgb(46 46 42 / 0.28);
+    border: 1px solid rgb(40 54 24 / 0.28);
     border-radius: 10px;
     background: var(--paper);
     color: var(--bronze);
@@ -86,11 +86,11 @@
 
   @keyframes pulse {
     0% {
-      box-shadow: 0 0 0 0 rgb(168 147 122 / 0.6);
+      box-shadow: 0 0 0 0 rgb(96 108 56 / 0.6);
     }
     80%,
     100% {
-      box-shadow: 0 0 0 9px rgb(168 147 122 / 0);
+      box-shadow: 0 0 0 9px rgb(96 108 56 / 0);
     }
   }
   .dayline-now {
@@ -125,7 +125,7 @@
     border-radius: 20px;
     background: radial-gradient(
       circle at calc(var(--px) * 100%) calc(var(--py) * 100%),
-      rgb(255 255 255 / 0.2),
+      rgb(254 250 224 / 0.2),
       transparent 55%
     );
     opacity: 0;
@@ -159,8 +159,7 @@
       grid-template-columns: repeat(5, 1fr);
       padding: 0.25rem;
       border-radius: 20px;
-      background: rgb(31 31 28 / 0.94);
-      backdrop-filter: blur(12px);
+      background: rgb(40 54 24);
       color: var(--sand-pale);
       box-shadow: var(--shadow);
     }
@@ -227,7 +226,7 @@
     overflow: hidden;
     border-radius: 20px;
     background: var(--linen);
-    box-shadow: 0 28px 50px -32px rgb(31 31 28 / 0.55);
+    box-shadow: 0 28px 50px -32px rgb(40 54 24 / 0.55);
   }
   .atlas-frame[data-zoomed="true"] {
     cursor: grab;
@@ -260,9 +259,9 @@
     padding: 0.25rem 0.7rem 0.25rem 0.45rem;
     border: 0;
     border-radius: 999px;
-    background: rgb(255 253 249 / 0.94);
+    background: rgb(254 250 224 / 0.94);
     color: var(--charcoal);
-    box-shadow: 0 6px 16px rgb(31 31 28 / 0.25);
+    box-shadow: 0 6px 16px rgb(40 54 24 / 0.25);
     font-size: 0.8rem;
     font-weight: 700;
     white-space: nowrap;
@@ -291,7 +290,7 @@
     height: 38px;
     border: 0;
     border-radius: 999px;
-    background: rgb(255 253 249 / 0.95);
+    background: rgb(254 250 224);
     color: var(--charcoal);
     box-shadow: var(--shadow);
     font-size: 1.15rem;
@@ -312,7 +311,7 @@
     border-radius: 20px;
     background: var(--paper);
     color: var(--charcoal);
-    box-shadow: 0 2px 18px rgb(31 31 28 / 0.1);
+    box-shadow: 0 2px 18px rgb(40 54 24 / 0.1);
   }
   .atlas-spot {
     display: grid;
@@ -331,7 +330,7 @@
   }
   .atlas-list button {
     padding: 0.4rem 0.8rem;
-    border: 1px solid rgb(46 46 42 / 0.25);
+    border: 1px solid rgb(40 54 24 / 0.25);
     border-radius: 999px;
     background: none;
     color: inherit;

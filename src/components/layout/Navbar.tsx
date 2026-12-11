@@ -4,28 +4,33 @@ import * as m from "motion/react-m";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import Icon from "@/components/ui/Icon";
-import { setDrawer, useCart } from "@/lib/store";
 
 const LINKS = [
-  { href: "/packages", label: "Packages" },
-  { href: "/stays", label: "Stays" },
-  { href: "/adventure", label: "Adventure" },
+  { href: "/", label: "Home" },
+  { href: "/stays", label: "Accommodation" },
+  { href: "/packages", label: "Day Out Packages" },
+  { href: "/adventure", label: "Experience" },
   { href: "/dining", label: "Dining" },
-  { href: "/gallery", label: "Gallery" },
-  { href: "/contact", label: "Contact" },
+  { href: "/about", label: "About Us" },
+  { href: "/contact", label: "Contact Us" },
 ] as const;
 
 const MORE = [
-  { href: "/about", label: "About" },
   { href: "/faq", label: "FAQ" },
 ] as const;
 
 export default function Navbar() {
   const pathname = usePathname();
-  const count = useCart().length;
+  const [scrolled, setScrolled] = useState(false);
   const [openOn, setOpenOn] = useState<string | null>(null);
   const open = openOn === pathname;
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -34,14 +39,15 @@ export default function Navbar() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const current = (href: string) => (pathname.startsWith(href) ? "page" : undefined);
+  const current = (href: string) =>
+    (href === "/" ? pathname === "/" : pathname.startsWith(href)) ? "page" : undefined;
 
   return (
     <>
-      <header className="nav">
+      <header className="nav" data-scrolled={scrolled || open} data-home={pathname === "/"}>
         <Link href="/" className="nav-logo" aria-label="Akash Lavish Resort, home">
           {/* eslint-disable-next-line @next/next/no-img-element -- small vector */}
-          <img src="/icons/logo-light.svg" alt="" width={167} height={40} />
+          <img src="/icons/logo.png" alt="" width={85} height={64} />
         </Link>
         <nav className="nav-links" aria-label="Main">
           {LINKS.map((link) => (
@@ -58,22 +64,9 @@ export default function Navbar() {
           ))}
         </nav>
         <div className="nav-end">
-          <Link href="/stays" className="btn nav-reserve" prefetch={false}>
-            Reserve your stay
+          <Link href="/contact#book" className="btn nav-reserve" prefetch={false}>
+            Reserve Your Stay
           </Link>
-          <button
-            type="button"
-            className="nav-cart"
-            aria-label={`Cart, ${count} ${count === 1 ? "item" : "items"}`}
-            onClick={() => setDrawer(true)}
-          >
-            <Icon name="cart" size={20} />
-            {count > 0 && (
-              <span key={count} className="nav-count" aria-hidden="true">
-                {count}
-              </span>
-            )}
-          </button>
           <button
             type="button"
             className="nav-toggle"
